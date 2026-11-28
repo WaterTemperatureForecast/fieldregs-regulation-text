@@ -1,8 +1,8 @@
 {
  "format": 1,
  "state": "SD",
- "built": "2026-10-16",
- "bytes": 3040211,
- "sha256": "9160cbf61d2bb926d804dccb41eb124547e826bee780403029649f45965582a6",
- "file": "41ee21c3f3fca7882c0e2e3c10875c192d3195f550a2d1eb9eae878e4fc4af0f.deflate"
+ "built": "2026-11-25",
+ "bytes": 3104207,
+ "sha256": "129d1e887815e81a118b6ada7d7b340c8953507ab5de14b3a370a4c174c3b45d",
+ "file": "a898a1e4cdb571dc86609762b0aec1244bc026d6d47267ccfe473f8807997ee5.deflate"
 }

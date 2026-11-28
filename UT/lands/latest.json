@@ -1,8 +1,8 @@
 {
  "format": 1,
  "state": "UT",
- "built": "2026-10-14",
- "bytes": 3899265,
- "sha256": "b0ccdec2ab46ba7e94c36f287128f6e840f593747377441149e186240ddab93d",
- "file": "b3e6eb1224d67a4921444c5fff1b8dc50146222839b367cca030ab95445d536d.deflate"
+ "built": "2026-11-26",
+ "bytes": 4168298,
+ "sha256": "2e1188ca3990bf8ebcc7d061dd7038b16e17a7db5dc2faded6f15516c02a99d0",
+ "file": "e8eabaf8d8b0425793cdb2544471e75a2b059c0c481d2d89cfcfa51fc6ca614f.deflate"
 }
