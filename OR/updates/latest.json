@@ -51,6 +51,71 @@
   },
   {
    "activity": "fishing",
+   "detail": "The sport harvest of razor clams is CLOSED from the Washington border to the California border for high levels of the marine biotoxin domoic acid.",
+   "effective": "Razor clams closed, whole coast: ODA page last updated 11/13/2026",
+   "effective_from": "2026-11-13",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-d0b070685abccc0c",
+   "scope_review": true,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 11/13/2026",
+   "units": [],
+   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Call the Shellfish Biotoxin Hotline before sport harvesting. Toll free: 1-800-448-2474\nThe Oregon Department of Agriculture's (ODA) shellfish biotoxin hotline is toll free and is updated as soon as shellfish biotoxins reach the closure limit.\nThe hotline is the best source for up-to-date clam, crab, and mussel biotoxin closure information.\nAlways check biotoxin openings and closures before collecting or eating shellfish or crab.",
+   "effective": "Check before every harvest: ODA page last updated 11/13/2026",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-616f1aac512507bc",
+   "scope_review": true,
+   "species": [
+    "razor_clam",
+    "bay_clam",
+    "oyster",
+    "dungeness_crab",
+    "red_rock_crab"
+   ],
+   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 11/13/2026",
+   "units": [],
+   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Always gut the crab and throw away the \"butter\" (guts) prior to cooking.\nIt is recommended you do not eat the 'butter' (guts) of the crab.",
+   "effective": "Crab guts advisory: ODA page last updated 11/13/2026",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-5a40302d19a35791",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab",
+    "red_rock_crab"
+   ],
+   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 11/13/2026",
+   "units": [],
+   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained for the period.",
    "effective": "Effective August 1 through November 30, 2026",
    "effective_from": "2026-08-01",
@@ -1207,6 +1272,26 @@
   },
   {
    "activity": "fishing",
+   "detail": "Closed.",
+   "effective": "All-Depth Season: Closed for the remainder of 2026",
+   "effective_from": "2026-10-30",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "odfw-073c1c0dd9a278f1",
+   "scope_review": true,
+   "species": [
+    "halibut"
+   ],
+   "title": "Pacific halibut — Columbia River Subarea (Cape Falcon, OR to Leadbetter Point, WA) - All-Depth Season: Closed for the remainder of 2026",
+   "units": [],
+   "url": "https://myodfw.com/pacific-halibut-sport-regulations",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "It is mandatory to have a functional descending device onboard the vessel when fishing for Pacific halibut, and to use the device when releasing any rockfish species when fishing outside (seaward) of the 30-fathom regulatory line .\nMay be taken by angling with a single line, no more than 2 hooks, and by spear.\nDaily bag limit Central Oregon Coast and Southern Oregon subareas: 2 Pacific halibut. No length limit.\nDaily bag limit Columbia River subarea: 1 Pacific halibut. No length Limit.\nPacific halibut possession limit: 1 daily bag limit at sea, 3 daily bag limits on land.\nPacific halibut annual limit: 6.\nFathom lines and conservation areas are defined by waypoints .\nThe Stonewall Bank Yelloweye Rockfish Conservation Area (about 15 miles west of Newport) is closed to Pacific halibut fishing. Anglers on vessels possessing Pacific halibut are prohibited from fishing in the Stonewall Bank YRCA, even when targeting legal species.\nPacific halibut seasons are managed and enforced based on port of landing. Halibut may only be landed into ports located within areas currently open to halibut retention, regardless of area of catch.\nWhen angling for Pacific halibut, salmon, bottomfish, tuna, and most other offshore pelagic species may be in possession or landed when Pacific halibut are onboard the vessel as regulations allow.\nIt is unlawful to fish for or take and retain any species while possessing onboard any species not allowed to be taken in that area at that time.\nDuring all-depth halibut days, either the offshore long-leader gear fishery OR the traditional general marine bottomfish fishery (lingcod and black rockfish) may be combined with halibut. The long-leader gear fishery and traditional bottomfish fishery cannot be combined on the same trip.\nSablefish and Pacific cod can be combined with all-depth halibut and the long-leader gear fishery or traditional bottomfish fishery. When retained, Pacific cod will count towards the bottomfish or long-leader gear bag limit.\nWhen combining Pacific halibut with an offshore long-leader gear trip, once the general marine species bag limit is exceeded with only long-leader approved species onboard, all anglers on the vessel must stop fishing for halibut and switch all halibut fishing gear to long-leader gear.\nAnglers are advised to consult the Oregon Sport Fishing Regulations for General (statewide), Zone, and Special Regulations prior to fishing.",
    "effective": "2026 season",
    "effective_from": "2026-01-01",
@@ -1259,6 +1344,30 @@
   },
   {
    "activity": "fishing",
+   "detail": "Cape Falcon to Humbug Mountain\nWithin the Stonewall Bank Yelloweye Rockfish Conservation Area salmon angling is restricted to trolling on all depth halibut days.",
+   "effective": "2026 season note",
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "odfw-0ab6e01f2af97489",
+   "scope_review": true,
+   "species": [
+    "chinook",
+    "coho",
+    "pink",
+    "chum",
+    "sockeye"
+   ],
+   "title": "Ocean salmon — Cape Falcon to Humbug Mountain - 2026 season note",
+   "units": [],
+   "url": "https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "Humbug Mountain to OR/CA Border\nFrom August 19, retention of coho prohibited in this area.",
    "effective": "Mark-Selective Coho (fin-clipped) Season - Cape Falcon to OR/CA border: 2026-08-19 to 2026-12-31",
    "effective_from": "2026-08-19",
@@ -1270,6 +1379,29 @@
     "coho"
    ],
    "title": "Ocean salmon — Humbug Mountain to OR/CA border - Mark-Selective Coho (fin-clipped) Season - Cape Falcon to OR/CA border: 2026-08-19 to 2026-12-31",
+   "units": [],
+   "url": "https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Cape Falcon to OR/CA Border\nClosed.\nChinook Season (all salmon except coho) from Cape Falcon to OR/CA border will reopen March 15, 2027 unless modified by in-season action in March 2027.",
+   "effective": "Season note: 2027-01-01 to 2027-03-14",
+   "effective_from": "2027-01-01",
+   "effective_to": "2027-03-14",
+   "gear_tokens": [],
+   "id": "odfw-106630bac96a9a88",
+   "scope_review": true,
+   "species": [
+    "chinook",
+    "pink",
+    "chum",
+    "sockeye"
+   ],
+   "title": "Ocean salmon — Cape Falcon to OR/CA border - Season note: 2027-01-01 to 2027-03-14",
    "units": [],
    "url": "https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf",
    "water_ids": [],
@@ -1337,8 +1469,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-11-28T14:51:11.000Z",
- "snapshot_day": "2026-11-28",
- "source_checked": "2026-11-28T14:51:11.000Z",
+ "published": "2026-11-29T14:49:31.000Z",
+ "snapshot_day": "2026-11-29",
+ "source_checked": "2026-11-29T14:49:31.000Z",
  "state": "OR"
 }
