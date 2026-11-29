@@ -3,7 +3,7 @@
  "state": "CA",
  "built": "2026-11-08T19:56:26+00:00",
  "pack_version": "2026.42",
- "inputs_sha256": "378ab9dc5ed4a83b78bbe36d4cd603e560bf47891956dba87d47c2c821f0de67",
+ "inputs_sha256": "b4c78969eac7ca0ad9eef0ff1b9c9d51a8163ed7b1dd00a5c12859c8a6d03db1",
  "core": {
   "file": "2dc2910387d811413af526567dba9d867030205bdf31a6e6eba4fd8d37e671b6.pmtiles",
   "bytes": 5504812,
@@ -13,9 +13,9 @@
   "tiles": 22090
  },
  "land": {
-  "file": "3806198a38abefdd0d9860da36d4c4ba9571c8d128a67ecebc96fd8febe20407.pmtiles",
-  "bytes": 18339104,
-  "sha256": "3806198a38abefdd0d9860da36d4c4ba9571c8d128a67ecebc96fd8febe20407",
+  "file": "cb23cb45f02e9227b10752b62fa84cffcc6df7d752f920fd733bed597e1e290a.pmtiles",
+  "bytes": 18945317,
+  "sha256": "cb23cb45f02e9227b10752b62fa84cffcc6df7d752f920fd733bed597e1e290a",
   "minzoom": 3,
   "maxzoom": 12,
   "tiles": 9670
