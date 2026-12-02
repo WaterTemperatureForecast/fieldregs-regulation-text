@@ -52,16 +52,16 @@
   {
    "activity": "fishing",
    "detail": "The sport harvest of razor clams is CLOSED from the Washington border to the California border for high levels of the marine biotoxin domoic acid.",
-   "effective": "Razor clams closed, whole coast: ODA page last updated 11/13/2026",
-   "effective_from": "2026-11-13",
+   "effective": "Razor clams closed, whole coast: ODA page last updated 11/30/2026",
+   "effective_from": "2026-11-30",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-d0b070685abccc0c",
+   "id": "odfw-65846bf7fde28772",
    "scope_review": true,
    "species": [
     "razor_clam"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 11/13/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 11/30/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -72,11 +72,11 @@
   {
    "activity": "fishing",
    "detail": "Call the Shellfish Biotoxin Hotline before sport harvesting. Toll free: 1-800-448-2474\nThe Oregon Department of Agriculture's (ODA) shellfish biotoxin hotline is toll free and is updated as soon as shellfish biotoxins reach the closure limit.\nThe hotline is the best source for up-to-date clam, crab, and mussel biotoxin closure information.\nAlways check biotoxin openings and closures before collecting or eating shellfish or crab.",
-   "effective": "Check before every harvest: ODA page last updated 11/13/2026",
+   "effective": "Check before every harvest: ODA page last updated 11/30/2026",
    "effective_from": "2026-01-01",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-616f1aac512507bc",
+   "id": "odfw-a3f5a0081b0c1c42",
    "scope_review": true,
    "species": [
     "razor_clam",
@@ -85,7 +85,7 @@
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 11/13/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 11/30/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -96,243 +96,23 @@
   {
    "activity": "fishing",
    "detail": "Always gut the crab and throw away the \"butter\" (guts) prior to cooking.\nIt is recommended you do not eat the 'butter' (guts) of the crab.",
-   "effective": "Crab guts advisory: ODA page last updated 11/13/2026",
+   "effective": "Crab guts advisory: ODA page last updated 11/30/2026",
    "effective_from": "2026-01-01",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-5a40302d19a35791",
+   "id": "odfw-ecffce5042defb10",
    "scope_review": true,
    "species": [
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 11/13/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 11/30/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
    "zones": [
     "marine"
    ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained for the period.",
-   "effective": "Effective August 1 through November 30, 2026",
-   "effective_from": "2026-08-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-7b9bedfb004da577",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Necanicum River - Effective August 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/necanicum-river",
-    "northwest/necanicum-river#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Nehalem River up to Foss Rd (CC) Bridge (RM 15.1) and in the North Fork Nehalem River from the mouth to Hwy 53 bridge\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained in aggregate for the period.",
-   "effective": "Effective July 1 through November 30, 2026",
-   "effective_from": "2026-07-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-eb9d58cbeb9a0673",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Nehalem River (Mainstem), Bay, and North Fork - Effective July 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/nehalem-river-mainstem-and-bay",
-    "northwest/nehalem-river-mainstem-and-bay#0",
-    "northwest/nehalem-river-north-fork",
-    "northwest/nehalem-river-north-fork#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Tillamook Bay from the tips of the jetties upstream to Hwy 101 bridges on Kilchis, Miami, Wilson, and Trask Rivers, and Burton Bridge on the Tillamook River, Tillamook River above Burton Bridge, Wilson River (Mainstem) from Hwy 101 bridge to Jordan Creek, Trask River (Mainstem) from Hwy 101 bridge to confluence of North and South Forks, Kilchis River from Hwy 101 bridge to Tilden Bluff Rd Bridge (RM 11), and Miami River above Hwy 101 bridge\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than five adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective August 1 through November 30, 2026",
-   "effective_from": "2026-08-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-88dafa49e69cf651",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Tillamook Bay - Miami, Kilchis, Wilson, Trask, and Tillamook Rivers - Effective August 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/kilchis-river",
-    "northwest/kilchis-river#0",
-    "northwest/miami-river",
-    "northwest/miami-river#0",
-    "northwest/miami-river#1p",
-    "northwest/tillamook-bay",
-    "northwest/tillamook-bay#0p",
-    "northwest/tillamook-bay#1p",
-    "northwest/tillamook-river",
-    "northwest/tillamook-river#0",
-    "northwest/tillamook-river#1p",
-    "northwest/trask-river-mainstem",
-    "northwest/trask-river-mainstem#0",
-    "northwest/wilson-river-mainstem",
-    "northwest/wilson-river-mainstem#0p",
-    "northwest/wilson-river-mainstem#1p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Nestucca River and Bay up to First Bridge (near Beaver), the Little Nestucca River from Hwy 101 to USFS bridge at Dolph, and Three Rivers from the mouth to hatchery deadline and above the hatchery weir:\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than two adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective August 1 through November 30, 2026",
-   "effective_from": "2026-08-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-01ceb7d4c40106c8",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Nestucca River & Bay, Little Nestucca River, and Three Rivers - Effective August 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/little-nestucca-river",
-    "northwest/little-nestucca-river#0",
-    "northwest/nestucca-river-and-bay",
-    "northwest/nestucca-river-and-bay#0",
-    "northwest/three-rivers",
-    "northwest/three-rivers#0",
-    "northwest/three-rivers#1",
-    "northwest/three-rivers#2p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Three Rivers from the mouth to hatchery deadline:\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than two adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective October 1 through November 30, 2026",
-   "effective_from": "2026-10-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-deed1ed86ea753fd",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Nestucca River & Bay, Little Nestucca River, and Three Rivers - Effective October 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/three-rivers",
-    "northwest/three-rivers#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In Beaver Creek (Lincoln County) from the walking bridge at Ona Beach State Park upstream to the confluence of Beaver Creek and South Fork Beaver Creek\nThe daily adult wild coho salmon bag limit is one fish;\nNo more than three adult wild coho salmon may be retained for the period; and\nThe daily jack wild coho salmon bag limit is one fish in aggregate.",
-   "effective": "Effective November 1 through November 30, 2026",
-   "effective_from": "2026-11-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-97de51c9d38e2188",
-   "scope_review": false,
-   "species": [
-    "coho"
-   ],
-   "title": "Beaver Creek (Lincoln Co.) - Effective November 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/beaver-creek-lincoln-co",
-    "northwest/beaver-creek-lincoln-co#0p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Umpqua River (Mainstem) from the visible tips of the jetties to the North and South Umpqua confluence, Mainstem Smith River (Douglas Co.) from the mouth to Spencer Creek, and North Fork Smith River (Douglas Co.) from the mouth to Johnson Creek\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than five adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective July 1 through November 30, 2026",
-   "effective_from": "2026-07-01",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-a89f54827c33abe0",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Umpqua River (Mainstem), Smith River (Douglas Co.), North Fork Smith River (Douglas Co.) - Effective July 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "southwest/smith-river-mainstem-douglas-co",
-    "southwest/smith-river-mainstem-douglas-co#0",
-    "southwest/smith-river-north-fork-douglas-co",
-    "southwest/smith-river-north-fork-douglas-co#0",
-    "southwest/umpqua-river-mainstem",
-    "southwest/umpqua-river-mainstem#1"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the North Umpqua River from the mouth to the marker below Soda Springs Dam\nAngling for and retention of steelhead is closed\nAll other permanent rules for the Southwest Zone, as stated in the current annual Oregon Sport Fishing Regulations, remain in effect",
-   "effective": "Effective August 10 through November 30, 2026",
-   "effective_from": "2026-08-10",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-7bbe01dd75f1f4c8",
-   "scope_review": false,
-   "species": [
-    "steelhead"
-   ],
-   "title": "North Umpqua River - Effective August 10 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "southwest/north-umpqua-river",
-    "southwest/north-umpqua-river#0",
-    "southwest/north-umpqua-river#1",
-    "southwest/north-umpqua-river#2",
-    "southwest/north-umpqua-river#3",
-    "southwest/north-umpqua-river#4",
-    "southwest/north-umpqua-river#5"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "From the Hwy 730 bridge near the mouth of the Umatilla River upstream to Threemile Dam:\nAngling for and retention of fall Chinook is closed.",
-   "effective": "Effective September 22, 2026 through November 30, 2026",
-   "effective_from": "2026-09-22",
-   "effective_to": "2026-11-30",
-   "gear_tokens": [],
-   "id": "odfw-8d870ba372bf5a85",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Umatilla River - Effective September 22, 2026 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northeast/umatilla-river",
-    "northeast/umatilla-river#0"
-   ],
-   "zones": []
   },
   {
    "activity": "fishing",
@@ -1469,8 +1249,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-11-30T14:43:30.000Z",
- "snapshot_day": "2026-11-30",
- "source_checked": "2026-11-30T14:43:30.000Z",
+ "published": "2026-12-01T14:42:03.000Z",
+ "snapshot_day": "2026-12-01",
+ "source_checked": "2026-12-01T14:42:03.000Z",
  "state": "OR"
 }
