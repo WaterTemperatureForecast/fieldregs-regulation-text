@@ -109,14 +109,14 @@
   {
    "activity": "fishing",
    "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/2/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 3 - Dec 4",
-   "effective_from": "2026-12-03",
+   "effective": "Dec 4",
+   "effective_from": "2026-12-04",
    "effective_to": "2026-12-04",
    "gear_tokens": [],
    "id": "cdfw-2211ca3954705833",
    "scope_review": true,
    "species": [],
-   "title": "Middle Fork Eel River - Dec 3 - Dec 4",
+   "title": "Middle Fork Eel River - Dec 4",
    "units": [],
    "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
    "water_ids": [
@@ -128,14 +128,14 @@
   {
    "activity": "fishing",
    "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/2/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 3 - Dec 4",
-   "effective_from": "2026-12-03",
+   "effective": "Dec 4",
+   "effective_from": "2026-12-04",
    "effective_to": "2026-12-04",
    "gear_tokens": [],
    "id": "cdfw-2bc4e22fd3d79ab5",
    "scope_review": false,
    "species": [],
-   "title": "Mattole River - Dec 3 - Dec 4",
+   "title": "Mattole River - Dec 4",
    "units": [],
    "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
    "water_ids": [
@@ -146,14 +146,14 @@
   {
    "activity": "fishing",
    "detail": "North Coast low-flow closures (T14 §8.00)\nMendocino Coast Streams: All rivers, creeks, and streams that flow directly into the Pacific Ocean (and its bays) in Mendocino County, except for the Russian and Gualala rivers (T14 §8.00(b)(2)).\nLow-flow status: Closed to fishing (CDFW update 12/2/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 3 - Dec 4",
-   "effective_from": "2026-12-03",
+   "effective": "Dec 4",
+   "effective_from": "2026-12-04",
    "effective_to": "2026-12-04",
    "gear_tokens": [],
    "id": "cdfw-95c9581e5c0090eb",
    "scope_review": false,
    "species": [],
-   "title": "Mendocino Coast Streams - Dec 3 - Dec 4",
+   "title": "Mendocino Coast Streams - Dec 4",
    "units": [],
    "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
    "water_ids": [
@@ -172,8 +172,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-03T14:02:35.000Z",
- "snapshot_day": "2026-12-03",
- "source_checked": "2026-12-03T14:02:35.000Z",
+ "published": "2026-12-04T14:03:53.000Z",
+ "snapshot_day": "2026-12-04",
+ "source_checked": "2026-12-04T14:03:53.000Z",
  "state": "CA"
 }
