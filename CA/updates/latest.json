@@ -108,15 +108,33 @@
   },
   {
    "activity": "fishing",
-   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/2/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 4",
-   "effective_from": "2026-12-04",
-   "effective_to": "2026-12-04",
+   "detail": "South Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 9:20 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 6",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-06",
+   "gear_tokens": [],
+   "id": "cdfw-0ffca22669117bd3",
+   "scope_review": true,
+   "species": [],
+   "title": "Carmel River / Adjacent Streams - Dec 5 - Dec 6",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/South-Central-Coast",
+   "water_ids": [],
+   "zones": [
+    "south-central"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 5:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
    "gear_tokens": [],
    "id": "cdfw-2211ca3954705833",
    "scope_review": true,
    "species": [],
-   "title": "Middle Fork Eel River - Dec 4",
+   "title": "Middle Fork Eel River - Dec 5 - Dec 7",
    "units": [],
    "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
    "water_ids": [
@@ -127,15 +145,15 @@
   },
   {
    "activity": "fishing",
-   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/2/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 4",
-   "effective_from": "2026-12-04",
-   "effective_to": "2026-12-04",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 5:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
    "gear_tokens": [],
    "id": "cdfw-2bc4e22fd3d79ab5",
    "scope_review": false,
    "species": [],
-   "title": "Mattole River - Dec 4",
+   "title": "Mattole River - Dec 5 - Dec 7",
    "units": [],
    "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
    "water_ids": [
@@ -145,15 +163,15 @@
   },
   {
    "activity": "fishing",
-   "detail": "North Coast low-flow closures (T14 §8.00)\nMendocino Coast Streams: All rivers, creeks, and streams that flow directly into the Pacific Ocean (and its bays) in Mendocino County, except for the Russian and Gualala rivers (T14 §8.00(b)(2)).\nLow-flow status: Closed to fishing (CDFW update 12/2/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 4",
-   "effective_from": "2026-12-04",
-   "effective_to": "2026-12-04",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nMendocino Coast Streams: All rivers, creeks, and streams that flow directly into the Pacific Ocean (and its bays) in Mendocino County, except for the Russian and Gualala rivers (T14 §8.00(b)(2)).\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 5:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
    "gear_tokens": [],
    "id": "cdfw-95c9581e5c0090eb",
    "scope_review": false,
    "species": [],
-   "title": "Mendocino Coast Streams - Dec 4",
+   "title": "Mendocino Coast Streams - Dec 5 - Dec 7",
    "units": [],
    "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
    "water_ids": [
@@ -170,10 +188,101 @@
     "north-central/usal-creek-and-tributaries-mendocino-co-also-see-section-8-00-b-low-fl"
    ],
    "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
+   "gear_tokens": [],
+   "id": "cdfw-1c1e1325cd324de9",
+   "scope_review": false,
+   "species": [],
+   "title": "Napa River - Dec 5 - Dec 7",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/napa-river-and-tributaries-napa-co-also-see-section-8-00-b-low-flow-re",
+    "north-central/the-napa-river-napa-county-between-trancas-avenue-in-napa-and-oakville"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
+   "gear_tokens": [],
+   "id": "cdfw-621ea9480de4a1fc",
+   "scope_review": false,
+   "species": [],
+   "title": "Gualala River - Dec 5 - Dec 7",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/gualala-river-mendocino-and-sonoma-cos-also-see-section-8-00-b-main-st"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
+   "gear_tokens": [],
+   "id": "cdfw-30a7ca45b69673a7",
+   "scope_review": true,
+   "species": [],
+   "title": "Russian Gulch - Dec 5 - Dec 7",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [],
+   "zones": [
+    "north-central"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
+   "gear_tokens": [],
+   "id": "cdfw-a8c1615b9ca03e95",
+   "scope_review": false,
+   "species": [],
+   "title": "Salmon Creek - Dec 5 - Dec 7",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/salmon-creek-and-tributaries-sonoma-co-also-see-section-8-00-b-low-flo"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/4/2026 9:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 5 - Dec 7",
+   "effective_from": "2026-12-05",
+   "effective_to": "2026-12-07",
+   "gear_tokens": [],
+   "id": "cdfw-44567c9e6893a86a",
+   "scope_review": false,
+   "species": [],
+   "title": "Walker Creek - Dec 5 - Dec 7",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/walker-creek-and-tributaries-marin-co-also-see-section-8-00-b-low-flow"
+   ],
+   "zones": []
   }
  ],
- "published": "2026-12-04T14:03:53.000Z",
- "snapshot_day": "2026-12-04",
- "source_checked": "2026-12-04T14:03:53.000Z",
+ "published": "2026-12-05T14:11:31.000Z",
+ "snapshot_day": "2026-12-05",
+ "source_checked": "2026-12-05T14:11:31.000Z",
  "state": "CA"
 }
