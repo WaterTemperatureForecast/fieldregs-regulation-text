@@ -1,0 +1,288 @@
+{
+ "closures": [
+  {
+   "activity": "fishing",
+   "detail": "41°17.6' N to 39°33.3' N\nCDFW, Nov 5, 2026: CDFW has increased the northern California area under a delayed recreational season opening for Dungeness crab. From the southern boundary of the Reading Rock marine protected areas (41⁰ 17.6’ N. latitude) to the southern boundary of Ten Mile State Marine Reserve (39° 33.3' N latitude), CDFW has followed the advice of state health officials and delayed the opening of the recreational Dungeness crab season due to unhealthy levels of domoic acid in the crab. Recreational take and/or possession of Dungeness crab is prohibited in these closed waters. This closure shall remain in effect until the Office of Environmental Health Hazard Assessment, in consultation with the State Public Health Officer at the California Department of Public Health (CDPH), determines that domoic acid no longer poses a significant public health risk.\nDelayed stretch, state waters: 41°17.6' N south to 39°33.3' N.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.",
+   "effective": "Nov 5, 2026 until further notice",
+   "effective_from": "2026-11-05",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-fff0b4dc19e7214d",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab"
+   ],
+   "title": "Dungeness crab, recreational opening delayed (domoic acid) - Nov 5, 2026 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing Zones\nCDFW in-season page, Oct 30, 2026: In coastal waters that are not closed due to a domoic acid advisory, the recreational Dungeness crab season will open on Nov. 7 under a trap prohibition. Only hoop nets, loop traps, or the hands may be used to capture crab. The commercial Dungeness crab season has been delayed from the California/Oregon border to Point Conception until at least January 1, 2027 to avoid the risk of entanglement with marine mammals and sea turtles.\nThe use of recreational crab traps will be restricted (PDF) from the California/Oregon border to Point Conception (34° 27' N latitude, Fishing Zones 1-5) until at least January 1, 2027, due to the number of confirmed entanglements this year and high abundance of humpback whales across the fishing grounds.",
+   "effective": "Nov 7, 2026 until further notice",
+   "effective_from": "2026-11-07",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-ee0a0cf560fb7d82",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab"
+   ],
+   "title": "Dungeness crab, recreational crab traps restricted - Nov 7, 2026 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Del Norte County\nThe recreational razor clam fishery in Del Norte County has been closed due to a human health risk.\nCDFW will be coordinating with health agencies to determine when this area may be reopened.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.",
+   "effective": "Oct 9, 2026 until further notice",
+   "effective_from": "2026-10-09",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-ae170642607f217e",
+   "scope_review": true,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Razor clams, Del Norte County closure (domoic acid) - Oct 9, 2026 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Humboldt County\nThe recreational razor clam fishery closed in Del Norte County on October 9, 2026, and remains closed in Humboldt County due to elevated levels of domoic acid in razor clams. (Humboldt County closure has been in effect since May 2, 2024)\nThe closure, which began in May 2024, remains in effect until state health agencies determine razor clams no longer pose a health risk.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.",
+   "effective": "May 2, 2024 until further notice",
+   "effective_from": "2024-05-02",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-cb7b5f29ad7cfa35",
+   "scope_review": true,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Razor clams, Humboldt County closure (domoic acid) - May 2, 2024 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/fishing/ocean/health-advisories",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "California coast\nIf toxin levels are high enough, warnings and quarantines are issued to protect the recreational fishing public and shellfish consumers.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.\nFor CDPH shellfish consumption advisories, check the News section on this web page, the CDPH website, and the CDPH Shellfish Biotoxin Information Line at 1 (800) 553-4133.\nClosures, delays and reopenings of recreational shellfish and crab fisheries are posted at https://wildlife.ca.gov/fishing/ocean/health-advisories",
+   "effective": "Standing",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-00ec9b7361b062d2",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab",
+    "red_rock_crab",
+    "razor_clam",
+    "pismo_clam",
+    "bay_clam",
+    "oyster",
+    "spiny_lobster"
+   ],
+   "title": "Shellfish and crab: biotoxin closures change at short notice - Standing",
+   "units": [],
+   "url": "https://wildlife.ca.gov/fishing/ocean/health-advisories",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 1:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-2211ca3954705833",
+   "scope_review": true,
+   "species": [],
+   "title": "Middle Fork Eel River - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
+   "water_ids": [
+    "north-coast/eel-river-humboldt-lake-mendocino-and-trinity-cos-section-8-00-low-flo",
+    "north-coast/eel-river-humboldt-lake-mendocino-and-trinity-cos"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 1:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-2bc4e22fd3d79ab5",
+   "scope_review": false,
+   "species": [],
+   "title": "Mattole River - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
+   "water_ids": [
+    "north-coast/mattole-river-humboldt-co-also-see-ection-8-00-a-low-flow-restrictions"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 1:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-c03034f2b086b067",
+   "scope_review": false,
+   "species": [],
+   "title": "Redwood Creek - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
+   "water_ids": [
+    "north-coast/redwood-creek-humboldt-co-also-see-section-8-00-a-low-flow-restriction"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "North Coast low-flow closures (T14 §8.00)\nMendocino Coast Streams: All rivers, creeks, and streams that flow directly into the Pacific Ocean (and its bays) in Mendocino County, except for the Russian and Gualala rivers (T14 §8.00(b)(2)).\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 1:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-95c9581e5c0090eb",
+   "scope_review": false,
+   "species": [],
+   "title": "Mendocino Coast Streams - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
+   "water_ids": [
+    "north-central/albion-river-mendocino-co-also-see-section-8-00-b-low-flow-restriction",
+    "north-central/alder-creek-mendocino-co-also-see-section-8-00-b-low-flow-restrictions",
+    "north-central/big-river-mendocino-co-also-see-section-8-00-b-low-flow-restrictions-m",
+    "north-central/cottoneva-creek-mendocino-co-main-stem-below-the-confluence-of-south-f",
+    "north-central/elk-creek-mendocino-co-also-see-section-8-00-b-low-flow-restrictions-m",
+    "north-central/garcia-river-mendocino-co-also-see-section-8-00-b-low-flow-restriction",
+    "north-central/greenwood-creek-mendocino-co-also-see-section-8-00-b-low-flow-restrict",
+    "north-central/navarro-river-mendocino-co-also-see-section-8-00-b-1-low-flow-restrict",
+    "north-central/noyo-river-mendocino-co-also-see-section-8-00-b-1-low-flow-restriction",
+    "north-central/ten-mile-river-mendocino-co-also-see-section-8-00-b-1-low-flow-restric",
+    "north-central/usal-creek-and-tributaries-mendocino-co-also-see-section-8-00-b-low-fl"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 11:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-1c1e1325cd324de9",
+   "scope_review": false,
+   "species": [],
+   "title": "Napa River - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/napa-river-and-tributaries-napa-co-also-see-section-8-00-b-low-flow-re",
+    "north-central/the-napa-river-napa-county-between-trancas-avenue-in-napa-and-oakville"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 11:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-621ea9480de4a1fc",
+   "scope_review": false,
+   "species": [],
+   "title": "Gualala River - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/gualala-river-mendocino-and-sonoma-cos-also-see-section-8-00-b-main-st"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 11:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-30a7ca45b69673a7",
+   "scope_review": true,
+   "species": [],
+   "title": "Russian Gulch - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [],
+   "zones": [
+    "north-central"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 11:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-a8c1615b9ca03e95",
+   "scope_review": false,
+   "species": [],
+   "title": "Salmon Creek - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/salmon-creek-and-tributaries-sonoma-co-also-see-section-8-00-b-low-flo"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Central Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/7/2026 11:00 AM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
+   "effective": "Dec 8 - Dec 9",
+   "effective_from": "2026-12-08",
+   "effective_to": "2026-12-09",
+   "gear_tokens": [],
+   "id": "cdfw-44567c9e6893a86a",
+   "scope_review": false,
+   "species": [],
+   "title": "Walker Creek - Dec 8 - Dec 9",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/Central-Coast",
+   "water_ids": [
+    "north-central/walker-creek-and-tributaries-marin-co-also-see-section-8-00-b-low-flow"
+   ],
+   "zones": []
+  }
+ ],
+ "published": "2026-12-08T14:02:57.000Z",
+ "snapshot_day": "2026-12-08",
+ "source_checked": "2026-12-08T14:02:57.000Z",
+ "state": "CA"
+}

@@ -2,6 +2,30 @@
  "closures": [
   {
    "activity": "fishing",
+   "detail": "Monday, December 7, 2026 - 10:05 AM MST With the season right around the corner, anglers should be aware of bag limit changes that have been set for the spring 2027 fisheries.\nIdaho’s spring steelhead season begins on Jan.\n1.",
+   "effective": "IDFG continues reduced steelhead bag limits statewide due to low returns",
+   "effective_from": "2026-12-07",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "idfg-650ad7c4feb9a143",
+   "scope_review": true,
+   "species": [
+    "steelhead"
+   ],
+   "title": "IDFG continues reduced steelhead bag limits statewide due to low returns - IDFG continues reduced steelhead bag limits statewide due to low returns",
+   "units": [],
+   "url": "https://idfg.idaho.gov/article/idfg-continues-reduced-steelhead-bag-limits-statewide-due-low-returns",
+   "water_ids": [
+    "clearwater/clearwater-river",
+    "clearwater/snake-river",
+    "magic-valley/snake-river",
+    "southeast/snake-river",
+    "upper-snake/snake-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "Wednesday, November 25, 2026 - 5:50 PM MST Bag limits and size restrictions on bass have been eliminated at this southeast Idaho reservoir.\nA change in bass regulations for Montpelier Reservoir in southeast Idaho has just taken effect.\nDuring the recent Idaho Fish and Game Commission meeting in Lewiston, a proposal to remove length restrictions and both bag and possession limits on bass in Montpelier Reservoir was approved.",
    "effective": "New rule change for anglers at Montpelier Reservoir to take effect immediately",
    "effective_from": "2026-11-25",
@@ -70,8 +94,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-07T14:27:20.000Z",
- "snapshot_day": "2026-12-07",
- "source_checked": "2026-12-07T14:27:20.000Z",
+ "published": "2026-12-08T14:28:09.000Z",
+ "snapshot_day": "2026-12-08",
+ "source_checked": "2026-12-08T14:28:09.000Z",
  "state": "ID"
 }
