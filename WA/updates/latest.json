@@ -516,46 +516,6 @@
   },
   {
    "activity": "fishing",
-   "detail": "Returns all public shellfish beaches in Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal) to permanent seasons listed in the Washington Sport Fishing Rules pamphlet and on the WDFW Clam, mussel, and oyster harvest webpage .",
-   "effective": "Dec. 9, 2026.",
-   "effective_from": "2026-12-09",
-   "effective_to": "2026-12-09",
-   "gear_tokens": [],
-   "id": "wdfw-9eea8c6ae17ecca6",
-   "scope_review": true,
-   "species": [
-    "oyster"
-   ],
-   "title": "Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal): All public beaches. (a subarea of Marine Area 9) - Dec. 9, 2026.",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-9-admiralty-inlet-and-marine-area-12-hood-canal-shellfish-beaches-update-2026-12",
-   "water_ids": [],
-   "zones": [
-    "marine-area-9"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Returns all public shellfish beaches in Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal) to permanent seasons listed in the Washington Sport Fishing Rules pamphlet and on the WDFW Clam, mussel, and oyster harvest webpage .",
-   "effective": "Dec. 9, 2026.",
-   "effective_from": "2026-12-09",
-   "effective_to": "2026-12-09",
-   "gear_tokens": [],
-   "id": "wdfw-35af92385021341e",
-   "scope_review": true,
-   "species": [
-    "oyster"
-   ],
-   "title": "Marine Area 9 (Admiralty Inlet) and Marine Area 12 (Hood Canal): All public beaches. (a subarea of Marine Area 12) - Dec. 9, 2026.",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-9-admiralty-inlet-and-marine-area-12-hood-canal-shellfish-beaches-update-2026-12",
-   "water_ids": [],
-   "zones": [
-    "marine-area-12"
-   ]
-  },
-  {
-   "activity": "fishing",
    "detail": "Opens Razor clam seasons for Mocrocks, Copalis, and Twin Harbors beaches.",
    "effective": "Dec. 5–11, 2026.",
    "effective_from": "2026-12-05",
@@ -1005,8 +965,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-09T15:02:37.000Z",
- "snapshot_day": "2026-12-09",
- "source_checked": "2026-12-09T15:02:37.000Z",
+ "published": "2026-12-10T15:04:53.000Z",
+ "snapshot_day": "2026-12-10",
+ "source_checked": "2026-12-10T15:04:53.000Z",
  "state": "WA"
 }
