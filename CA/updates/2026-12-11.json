@@ -1,0 +1,114 @@
+{
+ "closures": [
+  {
+   "activity": "fishing",
+   "detail": "41°17.6' N to 39°33.3' N\nCDFW, Nov 5, 2026: CDFW has increased the northern California area under a delayed recreational season opening for Dungeness crab. From the southern boundary of the Reading Rock marine protected areas (41⁰ 17.6’ N. latitude) to the southern boundary of Ten Mile State Marine Reserve (39° 33.3' N latitude), CDFW has followed the advice of state health officials and delayed the opening of the recreational Dungeness crab season due to unhealthy levels of domoic acid in the crab. Recreational take and/or possession of Dungeness crab is prohibited in these closed waters. This closure shall remain in effect until the Office of Environmental Health Hazard Assessment, in consultation with the State Public Health Officer at the California Department of Public Health (CDPH), determines that domoic acid no longer poses a significant public health risk.\nDelayed stretch, state waters: 41°17.6' N south to 39°33.3' N.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.",
+   "effective": "Nov 5, 2026 until further notice",
+   "effective_from": "2026-11-05",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-fff0b4dc19e7214d",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab"
+   ],
+   "title": "Dungeness crab, recreational opening delayed (domoic acid) - Nov 5, 2026 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing Zones\nCDFW in-season page, Oct 30, 2026: In coastal waters that are not closed due to a domoic acid advisory, the recreational Dungeness crab season will open on Nov. 7 under a trap prohibition. Only hoop nets, loop traps, or the hands may be used to capture crab. The commercial Dungeness crab season has been delayed from the California/Oregon border to Point Conception until at least January 1, 2027 to avoid the risk of entanglement with marine mammals and sea turtles.\nThe use of recreational crab traps will be restricted (PDF) from the California/Oregon border to Point Conception (34° 27' N latitude, Fishing Zones 1-5) until at least January 1, 2027, due to the number of confirmed entanglements this year and high abundance of humpback whales across the fishing grounds.",
+   "effective": "Nov 7, 2026 until further notice",
+   "effective_from": "2026-11-07",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-ee0a0cf560fb7d82",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab"
+   ],
+   "title": "Dungeness crab, recreational crab traps restricted - Nov 7, 2026 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Del Norte County\nThe recreational razor clam fishery in Del Norte County has been closed due to a human health risk.\nCDFW will be coordinating with health agencies to determine when this area may be reopened.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.",
+   "effective": "Oct 9, 2026 until further notice",
+   "effective_from": "2026-10-09",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-ae170642607f217e",
+   "scope_review": true,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Razor clams, Del Norte County closure (domoic acid) - Oct 9, 2026 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Humboldt County\nThe recreational razor clam fishery closed in Del Norte County on October 9, 2026, and remains closed in Humboldt County due to elevated levels of domoic acid in razor clams. (Humboldt County closure has been in effect since May 2, 2024)\nThe closure, which began in May 2024, remains in effect until state health agencies determine razor clams no longer pose a health risk.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.",
+   "effective": "May 2, 2024 until further notice",
+   "effective_from": "2024-05-02",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-cb7b5f29ad7cfa35",
+   "scope_review": true,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Razor clams, Humboldt County closure (domoic acid) - May 2, 2024 until further notice",
+   "units": [],
+   "url": "https://wildlife.ca.gov/fishing/ocean/health-advisories",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "California coast\nIf toxin levels are high enough, warnings and quarantines are issued to protect the recreational fishing public and shellfish consumers.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.\nFor CDPH shellfish consumption advisories, check the News section on this web page, the CDPH website, and the CDPH Shellfish Biotoxin Information Line at 1 (800) 553-4133.\nClosures, delays and reopenings of recreational shellfish and crab fisheries are posted at https://wildlife.ca.gov/fishing/ocean/health-advisories",
+   "effective": "Standing",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "cdfw-00ec9b7361b062d2",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab",
+    "red_rock_crab",
+    "razor_clam",
+    "pismo_clam",
+    "bay_clam",
+    "oyster",
+    "spiny_lobster"
+   ],
+   "title": "Shellfish and crab: biotoxin closures change at short notice - Standing",
+   "units": [],
+   "url": "https://wildlife.ca.gov/fishing/ocean/health-advisories",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  }
+ ],
+ "published": "2026-12-11T14:03:42.000Z",
+ "snapshot_day": "2026-12-11",
+ "source_checked": "2026-12-11T14:03:42.000Z",
+ "state": "CA"
+}

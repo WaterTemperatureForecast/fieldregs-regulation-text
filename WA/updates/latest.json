@@ -516,28 +516,6 @@
   },
   {
    "activity": "fishing",
-   "detail": "Opens Razor clam seasons for Mocrocks, Copalis, and Twin Harbors beaches.",
-   "effective": "Dec. 5–11, 2026.",
-   "effective_from": "2026-12-05",
-   "effective_to": "2026-12-11",
-   "gear_tokens": [],
-   "id": "wdfw-b5e1a64846ba0d4d",
-   "scope_review": false,
-   "species": [
-    "razor_clam"
-   ],
-   "title": "Copalis Beach ; which extends from the Grays Harbor north jetty to the Copalis River, and includes Ocean Shores, Oyhut, Ocean City and Copalis areas. Mocrocks Beach, which extends from the Copalis River to the southern boundary of the Quinault Reservation near the Moclips River, including Iron Springs, Roosevelt Beach, Pacific Beach and Moclips. Twin Harbors Beach, which extends from Cape Shoalwater to the south jetty at the mouth of Grays Harbor. - Dec. 5–11, 2026.",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/razor-clam-digs-approved-mocrocks-copalis-and-twin-harbors-beaches-dec-5-11-2026-12",
-   "water_ids": [
-    "puget-sound-coastal/copalis-river-grays-harbor-co",
-    "puget-sound-coastal/copalis-river-grays-harbor-co#0p",
-    "puget-sound-coastal/copalis-river-grays-harbor-co#1p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
    "detail": "Closes retention of chum salmon.\nMinimum size 12 inches. Daily limit six including no more than two each of Chinook and wild coho. Release chum.",
    "effective": "Nov. 28–Dec. 31, 2026.",
    "effective_from": "2026-11-28",
@@ -965,8 +943,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-10T15:04:53.000Z",
- "snapshot_day": "2026-12-10",
- "source_checked": "2026-12-10T15:04:53.000Z",
+ "published": "2026-12-11T15:01:20.000Z",
+ "snapshot_day": "2026-12-11",
+ "source_checked": "2026-12-11T15:01:20.000Z",
  "state": "WA"
 }
