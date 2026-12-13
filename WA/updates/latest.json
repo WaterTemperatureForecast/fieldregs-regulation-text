@@ -203,55 +203,6 @@
   },
   {
    "activity": "fishing",
-   "detail": "All game fish: Open under rules described in the Washington Sport Fishing Rules , except bait is prohibited. Salmon: Minimum size 12 inches. Daily limit two including no more than one wild adult. Release sockeye. Bait is prohibited.",
-   "effective": "Oct. 6, 2026, until further notice.",
-   "effective_from": "2026-10-06",
-   "effective_to": null,
-   "gear_tokens": [
-    "gear.no_bait"
-   ],
-   "id": "wdfw-2f08093290c9ea56",
-   "scope_review": false,
-   "species": [
-    "chinook",
-    "coho",
-    "chum",
-    "pink",
-    "salmon",
-    "sockeye"
-   ],
-   "title": "Quillayute River (Clallam County), from Olympic National Park boundary upstream to confluence of Sol Duc and Bogachiel rivers. - Oct. 6, 2026, until further notice.",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/quillayute-river-reopens-fishing-reduced-retention-limits-and-no-bait-2026-10",
-   "water_ids": [
-    "puget-sound-coastal/quillayute-river-clallam-co",
-    "puget-sound-coastal/quillayute-river-clallam-co#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "Reopens fishing in the Quillayute River with reduced salmon retention limits and prohibits bait for all species.",
-   "effective": "Oct. 6, 2026, until further notice.",
-   "effective_from": "2026-10-06",
-   "effective_to": null,
-   "gear_tokens": [
-    "gear.no_bait"
-   ],
-   "id": "wdfw-f3a12bf4f7f4ca54",
-   "scope_review": false,
-   "species": [],
-   "title": "Quillayute River (Clallam County), from Olympic National Park boundary upstream to confluence of Sol Duc and Bogachiel rivers. - Oct. 6, 2026, until further notice.",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/quillayute-river-reopens-fishing-reduced-retention-limits-and-no-bait-2026-10",
-   "water_ids": [
-    "puget-sound-coastal/quillayute-river-clallam-co",
-    "puget-sound-coastal/quillayute-river-clallam-co#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
    "detail": "Reduces hatchery steelhead daily limit.\nOpen daily. Daily limit 1 hatchery steelhead. Barbless hooks required.",
    "effective": "Sept. 18, 2026, until further notice.",
    "effective_from": "2026-09-18",
@@ -513,6 +464,32 @@
    "zones": [
     "marine-area-13"
    ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Returns Quillayute River and major tributaries to permanent rules beginning Dec. 16 as listed in the Washington Sport Fishing Rules , except prohibits the use of bait in the Sol Duc, Quillayute, and Dickey rivers, and in the Bogachiel River upstream of the confluence with Mill Creek. “All species” rules, including gear restrictions, are in effect as listed in the Washington Sport Fishing Rules .\nBogachiel River, from the mouth to the confluence with Mill Creek (47.928675, -124.425216), located approximately ¾ of a mile above the Bogachiel Hatchery: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Bogachiel River, from the confluence of Mill Creek to the Highway 101 Bridge: Game fish: statewide minimum size and daily limit, except release wild rainbow and cutthroat trout. Use of bait is prohibited. Bogachiel River, from the Highway 101 Bridge to the Olympic National Park boundary: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Calawah River, from the mouth to the forks (confluence with the North and South Fork Calawah rivers): Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Calawah River, South Fork, from the mouth to the Olympic National Park boundary: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Dickey River, from the Olympic National Park boundary upstream to the confluence of the East and West Fork Dickey rivers: Game fish: statewide minimum size and daily limit, except release wild rainbow and cutthroat trout. Use of bait is prohibited. Dickey River, East and West Forks: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Quillayute River, from the Olympic National Park boundary upstream to the confluence of Sol Duc and Bogachiel rivers: Game fish: statewide minimum size and daily limit, except release wild rainbow and cutthroat trout. Use of bait is prohibited. Sol Duc River, from the mouth to the concrete pump station at Sol Duc Hatchery: Game fish: statewide minimum size and daily limit, except release wild rainbow and cutthroat trout. Use of bait is prohibited. Sol Duc River, from the concrete pump station at Sol Duc Hatchery to the Olympic National Park boundary: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules .",
+   "effective": "Dec. 16–31, 2026.",
+   "effective_from": "2026-12-16",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "gear.no_bait"
+   ],
+   "id": "wdfw-055380d8b5e7eaa9",
+   "scope_review": false,
+   "species": [
+    "trout",
+    "brook_trout",
+    "cutthroat",
+    "lake_trout",
+    "tiger_trout"
+   ],
+   "title": "Quillayute River system update - Dec. 16–31, 2026.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/quillayute-river-system-update-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/quillayute-river-clallam-co"
+   ],
+   "zones": []
   },
   {
    "activity": "fishing",
@@ -887,6 +864,29 @@
   },
   {
    "activity": "fishing",
+   "detail": "Returns fishing to permanent rules listed in the Washington Sport Fishing Rules , except adds Selective Gear Rules with only one single-point hook allowed beginning Dec. 16.\nStatewide minimum size/daily limit, except release cutthroat trout and wild rainbow trout. Selective gear rules, except only one single-point barbless hook is allowed.",
+   "effective": "Dec. 16, 2026–March 31, 2027",
+   "effective_from": "2026-12-16",
+   "effective_to": "2027-03-31",
+   "gear_tokens": [
+    "gear.artificial_only",
+    "hook.single_point",
+    "hook.barbless"
+   ],
+   "id": "wdfw-a331c74465cedeaf",
+   "scope_review": false,
+   "species": [],
+   "title": "Clearwater River (Jefferson County) from the mouth to Snahapish River. Game fish - Dec. 16, 2026–March 31, 2027",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/clearwater-river-reopen-game-fish-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/clearwater-river-jefferson-co",
+    "puget-sound-coastal/clearwater-river-jefferson-co#0"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "Returns game fish seasons to permanent rules listed in the Washington Sport Fishing Rules in the Naselle and Willapa rivers. Opens salmon seasons in the Naselle and Willapa rivers with a reduced adult daily limit. “All species” rules, including gear restrictions, night closures, and areas listed as closed waters, are in effect as listed in the Washington Sport Fishing Rules .\nNaselle River from the U.S. Highway 101 Bridge to the Crown Mainline (Salme) Bridge: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Salmon: Open through Jan. 31. Minimum size 12 inches. Daily limit six including no more than one adult. Release wild Chinook and wild coho. Naselle River from the Crown Mainline (Salme) Bridge to the North Fork: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Willapa River from mouth (City of South Bend boat launch) to the Highway 6 Bridge (near the town of Lebam): Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Salmon: Open through Jan. 31. Minimum size 12 inches. Daily limit six including no more than one adult. Release wild Chinook and wild coho.",
    "effective": "Nov. 23, 2026–March 31, 2027",
    "effective_from": "2026-11-23",
@@ -943,8 +943,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-11T15:01:20.000Z",
- "snapshot_day": "2026-12-11",
- "source_checked": "2026-12-11T15:01:20.000Z",
+ "published": "2026-12-12T15:02:46.000Z",
+ "snapshot_day": "2026-12-12",
+ "source_checked": "2026-12-12T15:02:46.000Z",
  "state": "WA"
 }
