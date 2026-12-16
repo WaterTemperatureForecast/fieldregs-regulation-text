@@ -52,16 +52,16 @@
   {
    "activity": "fishing",
    "detail": "The sport harvest of razor clams is CLOSED from the Washington border to the California border for high levels of the marine biotoxin domoic acid.",
-   "effective": "Razor clams closed, whole coast: ODA page last updated 12/02/2026",
-   "effective_from": "2026-12-02",
+   "effective": "Razor clams closed, whole coast: ODA page last updated 12/11/2026",
+   "effective_from": "2026-12-11",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-986874bd89cebe8d",
+   "id": "odfw-508de2b1fe9aa9e6",
    "scope_review": true,
    "species": [
     "razor_clam"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 12/02/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 12/11/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -72,17 +72,17 @@
   {
    "activity": "fishing",
    "detail": "Sport crab harvesting is CLOSED from Cape Lookout to Tahkenitch Creek (north of Reedsport), and from Cape Blanco to the Californai border.",
-   "effective": "Crab closed, part of the coast: ODA page last updated 12/02/2026",
+   "effective": "Crab closed, part of the coast: ODA page last updated 12/11/2026",
    "effective_from": null,
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-db8c57235d16901d",
+   "id": "odfw-96b04fa550b112fb",
    "scope_review": true,
    "species": [
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Crab closed, part of the coast: ODA page last updated 12/02/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Crab closed, part of the coast: ODA page last updated 12/11/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -93,11 +93,11 @@
   {
    "activity": "fishing",
    "detail": "Call the Shellfish Biotoxin Hotline before sport harvesting. Toll free: 1-800-448-2474\nThe Oregon Department of Agriculture's (ODA) shellfish biotoxin hotline is toll free and is updated as soon as shellfish biotoxins reach the closure limit.\nThe hotline is the best source for up-to-date clam, crab, and mussel biotoxin closure information.\nAlways check biotoxin openings and closures before collecting or eating shellfish or crab.",
-   "effective": "Check before every harvest: ODA page last updated 12/02/2026",
+   "effective": "Check before every harvest: ODA page last updated 12/11/2026",
    "effective_from": "2026-01-01",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-0c88068b8d852e60",
+   "id": "odfw-c0cf367e437be525",
    "scope_review": true,
    "species": [
     "razor_clam",
@@ -106,7 +106,7 @@
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 12/02/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 12/11/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -117,23 +117,44 @@
   {
    "activity": "fishing",
    "detail": "Always gut the crab and throw away the \"butter\" (guts) prior to cooking.\nIt is recommended you do not eat the 'butter' (guts) of the crab.",
-   "effective": "Crab guts advisory: ODA page last updated 12/02/2026",
+   "effective": "Crab guts advisory: ODA page last updated 12/11/2026",
    "effective_from": "2026-01-01",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-d68f5640e84b1933",
+   "id": "odfw-454fef97cb8c0bcd",
    "scope_review": true,
    "species": [
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 12/02/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 12/11/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
    "zones": [
     "marine"
    ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nAngling for, and retention of, all Chinook salmon is closed.",
+   "effective": "Effective December 1 through December 31",
+   "effective_from": "2026-12-01",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "odfw-f82601ba5121f31f",
+   "scope_review": false,
+   "species": [
+    "chinook"
+   ],
+   "title": "Necanicum River - Effective December 1 through December 31",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "northwest/necanicum-river",
+    "northwest/necanicum-river#0"
+   ],
+   "zones": []
   },
   {
    "activity": "fishing",
@@ -840,27 +861,6 @@
   },
   {
    "activity": "fishing",
-   "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nEffective December 1 through December 31, angling for, and retention of, all Chinook salmon is closed.",
-   "effective": "Effective December 1 through December 31, angling for, and retention of, all Chinook salmon is closed.",
-   "effective_from": "2026-12-01",
-   "effective_to": "2026-12-31",
-   "gear_tokens": [],
-   "id": "odfw-663ea714d5bd9b25",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Necanicum River - Effective December 1 through December 31, angling for, and retention of, all Chinook salmon is closed.",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/necanicum-river",
-    "northwest/necanicum-river#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
    "detail": "Yelloweye and quillback rockfish are prohibited at all times and in all waters.",
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
@@ -1270,8 +1270,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-12-14T14:51:38.000Z",
- "snapshot_day": "2026-12-14",
- "source_checked": "2026-12-14T14:51:38.000Z",
+ "published": "2026-12-15T14:42:27.000Z",
+ "snapshot_day": "2026-12-15",
+ "source_checked": "2026-12-15T14:42:27.000Z",
  "state": "OR"
 }
