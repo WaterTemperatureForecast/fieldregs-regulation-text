@@ -80,32 +80,6 @@
   },
   {
    "activity": "fishing",
-   "detail": "Returns game fish seasons to permanent rules listed in the Washington Sport Fishing Rules in portions of the Calawah and Bogachiel rivers. Salmon fishing remains closed. “All species” rules, including gear restrictions, are in effect as listed in the Washington Sport Fishing Rules .\nBogachiel River from the mouth to the confluence with Mill Creek (47.928675, -124.425216), located approximately three-fourths of a mile above the Bogachiel Hatchery: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Salmon: closed Bogachiel River from the confluence of Mill Creek to the Olympic National Park boundary: All",
-   "effective": "Nov. 23, 2026, until further notice",
-   "effective_from": "2026-11-23",
-   "effective_to": null,
-   "gear_tokens": [],
-   "id": "wdfw-17df83903d518fb3",
-   "scope_review": false,
-   "species": [
-    "chinook",
-    "coho",
-    "chum",
-    "pink",
-    "salmon",
-    "sockeye"
-   ],
-   "title": "Lower Calawah and Bogachiel rivers to open for game fish - Nov. 23, 2026, until further notice",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/lower-calawah-and-bogachiel-rivers-open-game-fish-2026-11",
-   "water_ids": [
-    "puget-sound-coastal/bogachiel-river-clallam-jefferson-co",
-    "puget-sound-coastal/calawah-river-clallam-co"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
    "detail": "Returns to permanent rules listed in the Washington Sport Fishing Rules pamphlet .",
    "effective": "Nov. 6, 2026, until further notice.",
    "effective_from": "2026-11-06",
@@ -180,26 +154,6 @@
    "zones": [
     "marine-area-2"
    ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Closes all fishing on the Clearwater River.\nClosed to all fishing.",
-   "effective": "Oct. 16, 2026, until further notice.",
-   "effective_from": "2026-10-16",
-   "effective_to": null,
-   "gear_tokens": [],
-   "id": "wdfw-d162c8d19cbcc507",
-   "scope_review": false,
-   "species": [],
-   "title": "Clearwater River (Jefferson County) from the mouth upstream. - Oct. 16, 2026, until further notice.",
-   "units": [],
-   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/clearwater-river-close-all-fishing-2026-10",
-   "water_ids": [
-    "puget-sound-coastal/clearwater-river-jefferson-co",
-    "puget-sound-coastal/clearwater-river-jefferson-co#0",
-    "puget-sound-coastal/clearwater-river-jefferson-co#1"
-   ],
-   "zones": []
   },
   {
    "activity": "fishing",
@@ -920,8 +874,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-15T15:00:52.000Z",
- "snapshot_day": "2026-12-15",
- "source_checked": "2026-12-15T15:00:52.000Z",
+ "published": "2026-12-16T15:04:12.000Z",
+ "snapshot_day": "2026-12-16",
+ "source_checked": "2026-12-16T15:04:12.000Z",
  "state": "WA"
 }

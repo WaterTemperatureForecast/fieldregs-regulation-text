@@ -774,10 +774,30 @@
    "zones": [
     "upper-copper-river-and-upper-susitna-river-area"
    ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Sitka",
+   "effective": "SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE — Sitka",
+   "effective_from": "2026-12-15",
+   "effective_to": "2027-12-31",
+   "gear_tokens": [],
+   "id": "adfg-32b8b422133e9072",
+   "scope_review": true,
+   "species": [
+    "shrimp"
+   ],
+   "title": "SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE - SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE — Sitka",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4121",
+   "water_ids": [],
+   "zones": [
+    "sitka"
+   ]
   }
  ],
- "published": "2026-12-15T13:40:03.000Z",
- "snapshot_day": "2026-12-15",
- "source_checked": "2026-12-15T13:40:03.000Z",
+ "published": "2026-12-16T13:40:03.000Z",
+ "snapshot_day": "2026-12-16",
+ "source_checked": "2026-12-16T13:40:03.000Z",
  "state": "AK"
 }
