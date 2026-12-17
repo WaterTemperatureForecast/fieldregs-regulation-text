@@ -52,37 +52,16 @@
   {
    "activity": "fishing",
    "detail": "The sport harvest of razor clams is CLOSED from the Washington border to the California border for high levels of the marine biotoxin domoic acid.",
-   "effective": "Razor clams closed, whole coast: ODA page last updated 12/11/2026",
-   "effective_from": "2026-12-11",
+   "effective": "Razor clams closed, whole coast: ODA page last updated 12/16/2026",
+   "effective_from": "2026-12-16",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-508de2b1fe9aa9e6",
+   "id": "odfw-c536aeb83bc2908f",
    "scope_review": true,
    "species": [
     "razor_clam"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 12/11/2026",
-   "units": [],
-   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
-   "water_ids": [],
-   "zones": [
-    "marine"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Sport crab harvesting is CLOSED from Cape Lookout to Tahkenitch Creek (north of Reedsport), and from Cape Blanco to the Californai border.",
-   "effective": "Crab closed, part of the coast: ODA page last updated 12/11/2026",
-   "effective_from": null,
-   "effective_to": null,
-   "gear_tokens": [],
-   "id": "odfw-96b04fa550b112fb",
-   "scope_review": true,
-   "species": [
-    "dungeness_crab",
-    "red_rock_crab"
-   ],
-   "title": "Shellfish biotoxin closures (ODA) - Crab closed, part of the coast: ODA page last updated 12/11/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 12/16/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -93,11 +72,11 @@
   {
    "activity": "fishing",
    "detail": "Call the Shellfish Biotoxin Hotline before sport harvesting. Toll free: 1-800-448-2474\nThe Oregon Department of Agriculture's (ODA) shellfish biotoxin hotline is toll free and is updated as soon as shellfish biotoxins reach the closure limit.\nThe hotline is the best source for up-to-date clam, crab, and mussel biotoxin closure information.\nAlways check biotoxin openings and closures before collecting or eating shellfish or crab.",
-   "effective": "Check before every harvest: ODA page last updated 12/11/2026",
+   "effective": "Check before every harvest: ODA page last updated 12/16/2026",
    "effective_from": "2026-01-01",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-c0cf367e437be525",
+   "id": "odfw-a5d30e7f12e3c913",
    "scope_review": true,
    "species": [
     "razor_clam",
@@ -106,7 +85,7 @@
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 12/11/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 12/16/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -117,17 +96,17 @@
   {
    "activity": "fishing",
    "detail": "Always gut the crab and throw away the \"butter\" (guts) prior to cooking.\nIt is recommended you do not eat the 'butter' (guts) of the crab.",
-   "effective": "Crab guts advisory: ODA page last updated 12/11/2026",
+   "effective": "Crab guts advisory: ODA page last updated 12/16/2026",
    "effective_from": "2026-01-01",
    "effective_to": null,
    "gear_tokens": [],
-   "id": "odfw-454fef97cb8c0bcd",
+   "id": "odfw-231eeb008f8dcd33",
    "scope_review": true,
    "species": [
     "dungeness_crab",
     "red_rock_crab"
    ],
-   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 12/11/2026",
+   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 12/16/2026",
    "units": [],
    "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
    "water_ids": [],
@@ -1270,8 +1249,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-12-16T14:44:57.000Z",
- "snapshot_day": "2026-12-16",
- "source_checked": "2026-12-16T14:44:57.000Z",
+ "published": "2026-12-17T14:40:46.000Z",
+ "snapshot_day": "2026-12-17",
+ "source_checked": "2026-12-17T14:40:46.000Z",
  "state": "OR"
 }

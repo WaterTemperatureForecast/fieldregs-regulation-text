@@ -207,6 +207,26 @@
   },
   {
    "activity": "fishing",
+   "detail": "Prince of Wales Island",
+   "effective": "KASAAN BAY AND SKOWL ARM PERSONAL USE AND SPORT SHRIMP POT FISHERY REMAINS CLOSED — Prince of Wales Island",
+   "effective_from": "2026-12-16",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "adfg-84643004f30fab14",
+   "scope_review": true,
+   "species": [
+    "shrimp"
+   ],
+   "title": "KASAAN BAY AND SKOWL ARM PERSONAL USE AND SPORT SHRIMP POT FISHERY REMAINS CLOSED - KASAAN BAY AND SKOWL ARM PERSONAL USE AND SPORT SHRIMP POT FISHERY REMAINS CLOSED — Prince of Wales Island",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4123",
+   "water_ids": [],
+   "zones": [
+    "prince-of-wales-island"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "Prince of Wales Island\n(Craig) - The sport shrimp pot fisheries in Kasaan Bay and Skowl Arm will remain closed from 12:01 a.m., Wednesday, January 7, through Thursday, December 31, 2026. The closed waters include all waters of Kasaan Bay and Skowl Arm west of the longitude of Kasaan Point at 132°16.87′ W long.\nThe Kasaan Bay and Skowl Arm personal use and sport shrimp pot fisheries were closed in July 2025. These closures were implemented due to significant decreases in abundance observed in department pot survey catch per unit effort (CPUE) data, commercial shrimp pot fishery data, and poor personal use harvest throughout the area. The department’s most recent shrimp pot survey in the fall of 2025 indicated further decreases in abundance, with CPUE rates being the lowest recorded since the shrimp pot surveys began in 2011. Continued indicators of poor stock health, combined with weak commercial fishery performance in recent seasons, resulted in the closure of the commercial fishery for the 2025 and 2026 seasons. The personal use and sport shrimp pot fisheries closure will extend through the 2026 season.\nThe intention of this closure is to allow spot shrimp abundance in Kasaan Bay and Skowl Arm to rebuild to levels that allow sustainable harvest for all user groups. This closure will remain in effect for the 2026 season and will be reevaluated following completion of the department’s annual shrimp pot survey in the fall of 2026.\nFor further information, contact the Prince of Wales Sport Fish office at 907-826-2498 or visit our website .",
    "effective": "Kasaan Bay and Skowl Arm Sport Shrimp Pot Fisheries Remain Closed — Prince of Wales Island",
    "effective_from": "2026-01-06",
@@ -777,6 +797,26 @@
   },
   {
    "activity": "fishing",
+   "detail": "Juneau",
+   "effective": "SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED — Juneau",
+   "effective_from": "2026-12-16",
+   "effective_to": "2027-12-31",
+   "gear_tokens": [],
+   "id": "adfg-0aa33c5db9d0fad8",
+   "scope_review": true,
+   "species": [
+    "shrimp"
+   ],
+   "title": "SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED - SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED — Juneau",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4122",
+   "water_ids": [],
+   "zones": [
+    "juneau-glacier-bay"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "Sitka",
    "effective": "SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE — Sitka",
    "effective_from": "2026-12-15",
@@ -796,8 +836,8 @@
    ]
   }
  ],
- "published": "2026-12-16T13:40:03.000Z",
- "snapshot_day": "2026-12-16",
- "source_checked": "2026-12-16T13:40:03.000Z",
+ "published": "2026-12-17T13:40:03.000Z",
+ "snapshot_day": "2026-12-17",
+ "source_checked": "2026-12-17T13:40:03.000Z",
  "state": "AK"
 }

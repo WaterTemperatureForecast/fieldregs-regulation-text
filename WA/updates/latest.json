@@ -2,6 +2,25 @@
  "closures": [
   {
    "activity": "fishing",
+   "detail": "Closes all fishing",
+   "effective": "Dec. 17, 2026, until further notice",
+   "effective_from": "2026-12-17",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-7431bdf22746c30a",
+   "scope_review": false,
+   "species": [],
+   "title": "From the WDFW hatchery outlet to the U.S. Highway 101 Bridge Rule: Closed to all fishing Reason for actions: This rule is necessary to minimize fishery-related impacts on wild coho returns and increase the likelihood that a sufficient number will reach the spawning grounds to meet conservation objectives. The Department will continue to monitor conditions and assess returns and may make additional changes if necessary. - Dec. 17, 2026, until further notice",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/portion-stevens-creek-closes-fishing-dec-17-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/stevens-creek-grays-harbor-co",
+    "puget-sound-coastal/stevens-creek-grays-harbor-co#2"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "Opens game fish and salmon seasons in portions of the Chehalis, Humptulips, Satsop, and Skookumchuck rivers, and opens game fish season in portions of the Wynoochee River. See below for specific areas and rules.\nChehalis River from the mouth to the mouth of the Skookumchuck River, including all channels, sloughs, and interconnected waterways: All",
    "effective": "Nov. 29, 2026, until further notice",
    "effective_from": "2026-11-29",
@@ -874,8 +893,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-16T15:04:12.000Z",
- "snapshot_day": "2026-12-16",
- "source_checked": "2026-12-16T15:04:12.000Z",
+ "published": "2026-12-17T15:00:03.000Z",
+ "snapshot_day": "2026-12-17",
+ "source_checked": "2026-12-17T15:00:03.000Z",
  "state": "WA"
 }
