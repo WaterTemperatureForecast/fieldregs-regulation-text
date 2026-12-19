@@ -2,6 +2,82 @@
  "closures": [
   {
    "activity": "fishing",
+   "detail": "Closes sturgeon retention in Jan. and April. Species effected : White sturgeon.\nJan. 1–31: Catch-and-release fishing only. Feb. 1–March 31: Daily limit one. Minimum fork length 43 inches. Maximum fork length 54 inches. April 1–30: Catch-and-release fishing only.",
+   "effective": "Sturgeon retention delayed in John Day Pool until Feb. 1",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-5751ee9797683afd",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River, from John Day Dam to McNary Dam and all adjacent Washington tributaries. Effective dates and sturgeon - Sturgeon retention delayed in John Day Pool until Feb. 1",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-delayed-john-day-pool-until-feb-1-2026-12",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#30",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#31",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#32",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#33"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes sturgeon retention.",
+   "effective": "Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "effective_from": "2027-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-3a7d2738740d15c1",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River, from The Dalles Dam to John Day Dam and all adjacent Washington tributaries. - Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-closes-dalles-pool-2026-12",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#25",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#26",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#27",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#28",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#29"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes sturgeon retention.",
+   "effective": "Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "effective_from": "2027-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-d21ef3652ed7eda6",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River, from Bonneville Dam to The Dalles Dam and all adjacent Washington tributaries. - Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-closes-bonneville-pool-2026-12",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#18",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#19",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#20",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#21",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#22",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#23",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#24"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "Closes all fishing",
    "effective": "Dec. 17, 2026, until further notice",
    "effective_from": "2026-12-17",
@@ -893,8 +969,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-18T15:09:22.000Z",
- "snapshot_day": "2026-12-18",
- "source_checked": "2026-12-18T15:09:22.000Z",
+ "published": "2026-12-19T15:01:49.000Z",
+ "snapshot_day": "2026-12-19",
+ "source_checked": "2026-12-19T15:01:49.000Z",
  "state": "WA"
 }
