@@ -31,6 +31,64 @@
   },
   {
    "activity": "fishing",
+   "detail": "Angling for and retention of steelhead is prohibited Friday, January 1 – Wednesday, March 31.",
+   "effective": "The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam)",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-0e749bd935850e92",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Columbia River - The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam)",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "columbia-river/columbia-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Season : Open Monday, February 1 – Wednesday, March 31, seven days per week or until quota is met.",
+   "effective": "JOHN DAY POOL",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-f7d86cb7d19abd23",
+   "scope_review": false,
+   "species": [],
+   "title": "Columbia River - JOHN DAY POOL",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "columbia-river/columbia-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Bag Limit : The daily bag limit is one fish. The annual bag limit is two fish (applicable to any/all sturgeon fisheries statewide).",
+   "effective": "JOHN DAY POOL",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-0ac6a0760c568eb6",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River - JOHN DAY POOL",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "columbia-river/columbia-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "The retention of sturgeon is closed . Catch-and-release fishing is allowed except in the sanctuary closure areas during May 1 - August 31.",
    "effective": "Columbia River Mainstem and Reservoirs, Buoy 10 to McNary Dam‌",
    "effective_from": null,
@@ -728,11 +786,11 @@
   {
    "activity": "fishing",
    "detail": "November 1 – December 31: Retention of hatchery coho and hatchery steelhead allowed; all Chinook must be released. The daily adult bag limit is two hatchery salmon/steelhead (coho and steelhead only).",
-   "effective": "Buoy 10 upstream to Bonneville Dam: November 1 – December 31",
+   "effective": "Buoy 10 to Bonneville Dam: November 1 – December 31",
    "effective_from": "2026-11-01",
    "effective_to": "2026-12-31",
    "gear_tokens": [],
-   "id": "odfw-b1d3bec3fe03ccf8",
+   "id": "odfw-edfb8be0b96580ad",
    "scope_review": false,
    "species": [
     "chinook",
@@ -743,7 +801,7 @@
     "sockeye",
     "steelhead"
    ],
-   "title": "Columbia River - Buoy 10 upstream to Bonneville Dam: November 1 – December 31",
+   "title": "Columbia River - Buoy 10 to Bonneville Dam: November 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -754,16 +812,16 @@
   {
    "activity": "fishing",
    "detail": "Wild coho caught downstream of the Hood River Bridge from October 16 – December 31 must be released.",
-   "effective": "Bonneville Dam upstream to The Dalles Dam: October 16 – December 31",
+   "effective": "Bonneville Dam to The Dalles Dam: October 16 – December 31",
    "effective_from": "2026-10-16",
    "effective_to": "2026-12-31",
    "gear_tokens": [],
-   "id": "odfw-a5ca4761a5a695b8",
+   "id": "odfw-5f0f70b6cfa0d17f",
    "scope_review": false,
    "species": [
     "coho"
    ],
-   "title": "Columbia River - Bonneville Dam upstream to The Dalles Dam: October 16 – December 31",
+   "title": "Columbia River - Bonneville Dam to The Dalles Dam: October 16 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -774,11 +832,11 @@
   {
    "activity": "fishing",
    "detail": "November 1 – December 31: Retention of coho and hatchery steelhead allowed; all Chinook must be released. The daily adult bag limit is two salmon/steelhead (coho and steelhead only).",
-   "effective": "Bonneville Dam upstream to The Dalles Dam: November 1 – December 31",
+   "effective": "Bonneville Dam to The Dalles Dam: November 1 – December 31",
    "effective_from": "2026-11-01",
    "effective_to": "2026-12-31",
    "gear_tokens": [],
-   "id": "odfw-b022138ed0b10da2",
+   "id": "odfw-e2fe79cb79a8040e",
    "scope_review": false,
    "species": [
     "chinook",
@@ -789,7 +847,7 @@
     "sockeye",
     "steelhead"
    ],
-   "title": "Columbia River - Bonneville Dam upstream to The Dalles Dam: November 1 – December 31",
+   "title": "Columbia River - Bonneville Dam to The Dalles Dam: November 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -800,16 +858,16 @@
   {
    "activity": "fishing",
    "detail": "All steelhead must be released September 1 – December 31.",
-   "effective": "The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): September 1 – December 31",
+   "effective": "The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): September 1 – December 31",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
    "gear_tokens": [],
-   "id": "odfw-27b4099f73e3beb6",
+   "id": "odfw-f714dfd673e7abd6",
    "scope_review": false,
    "species": [
     "steelhead"
    ],
-   "title": "Columbia River - The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): September 1 – December 31",
+   "title": "Columbia River - The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): September 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -820,17 +878,17 @@
   {
    "activity": "fishing",
    "detail": "October 1 – December 31: The retention of coho is allowed; all Chinook must be released. The daily adult bag limit is two coho.",
-   "effective": "The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): October 1 – December 31",
+   "effective": "The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): October 1 – December 31",
    "effective_from": "2026-10-01",
    "effective_to": "2026-12-31",
    "gear_tokens": [],
-   "id": "odfw-954e671288f8eff2",
+   "id": "odfw-727619c181a70e73",
    "scope_review": false,
    "species": [
     "chinook",
     "coho"
    ],
-   "title": "Columbia River - The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): October 1 – December 31",
+   "title": "Columbia River - The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): October 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -1249,8 +1307,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-12-21T14:43:43.000Z",
- "snapshot_day": "2026-12-21",
- "source_checked": "2026-12-21T14:43:43.000Z",
+ "published": "2026-12-22T14:43:19.000Z",
+ "snapshot_day": "2026-12-22",
+ "source_checked": "2026-12-22T14:43:19.000Z",
  "state": "OR"
 }
