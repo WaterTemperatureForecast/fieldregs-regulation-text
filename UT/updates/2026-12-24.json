@@ -6,6 +6,7 @@
    "effective": "2026-07-02 to 2026-12-31",
    "effective_from": "2026-07-02",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "dwr-eef56e45197613d9",
    "scope_review": false,
    "species": [
@@ -22,8 +23,8 @@
    "zones": []
   }
  ],
- "published": "2026-11-08T14:58:46.000Z",
- "snapshot_day": "2026-11-08",
- "source_checked": "2026-11-08T14:58:46.000Z",
+ "published": "2026-12-24T15:01:26.000Z",
+ "snapshot_day": "2026-12-24",
+ "source_checked": "2026-12-24T15:01:26.000Z",
  "state": "UT"
 }

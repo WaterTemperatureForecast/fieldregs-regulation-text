@@ -6,6 +6,7 @@
    "effective": "October 19 through December 31, 2026",
    "effective_from": null,
    "effective_to": null,
+   "gear_tokens": [],
    "id": "odfw-c5f482678b617675",
    "scope_review": false,
    "species": [
@@ -30,10 +31,69 @@
   },
   {
    "activity": "fishing",
+   "detail": "Angling for and retention of steelhead is prohibited Friday, January 1 – Wednesday, March 31.",
+   "effective": "The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam)",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-0e749bd935850e92",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Columbia River - The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam)",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "columbia-river/columbia-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Season : Open Monday, February 1 – Wednesday, March 31, seven days per week or until quota is met.",
+   "effective": "JOHN DAY POOL",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-f7d86cb7d19abd23",
+   "scope_review": false,
+   "species": [],
+   "title": "Columbia River - JOHN DAY POOL",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "columbia-river/columbia-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Bag Limit : The daily bag limit is one fish. The annual bag limit is two fish (applicable to any/all sturgeon fisheries statewide).",
+   "effective": "JOHN DAY POOL",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-0ac6a0760c568eb6",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River - JOHN DAY POOL",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "columbia-river/columbia-river"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "The retention of sturgeon is closed . Catch-and-release fishing is allowed except in the sanctuary closure areas during May 1 - August 31.",
    "effective": "Columbia River Mainstem and Reservoirs, Buoy 10 to McNary Dam‌",
    "effective_from": null,
    "effective_to": null,
+   "gear_tokens": [],
    "id": "odfw-6b415dc63e61b1ba",
    "scope_review": false,
    "species": [
@@ -49,16 +109,82 @@
   },
   {
    "activity": "fishing",
-   "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained for the period.",
-   "effective": "Effective August 1 through November 30, 2026",
-   "effective_from": "2026-08-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-7b9bedfb004da577",
+   "detail": "The sport harvest of razor clams is CLOSED from the Washington border to the California border for high levels of the marine biotoxin domoic acid.",
+   "effective": "Razor clams closed, whole coast: ODA page last updated 12/16/2026",
+   "effective_from": "2026-12-16",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-c536aeb83bc2908f",
+   "scope_review": true,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Shellfish biotoxin closures (ODA) - Razor clams closed, whole coast: ODA page last updated 12/16/2026",
+   "units": [],
+   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Call the Shellfish Biotoxin Hotline before sport harvesting. Toll free: 1-800-448-2474\nThe Oregon Department of Agriculture's (ODA) shellfish biotoxin hotline is toll free and is updated as soon as shellfish biotoxins reach the closure limit.\nThe hotline is the best source for up-to-date clam, crab, and mussel biotoxin closure information.\nAlways check biotoxin openings and closures before collecting or eating shellfish or crab.",
+   "effective": "Check before every harvest: ODA page last updated 12/16/2026",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-a5d30e7f12e3c913",
+   "scope_review": true,
+   "species": [
+    "razor_clam",
+    "bay_clam",
+    "oyster",
+    "dungeness_crab",
+    "red_rock_crab"
+   ],
+   "title": "Shellfish biotoxin closures (ODA) - Check before every harvest: ODA page last updated 12/16/2026",
+   "units": [],
+   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Always gut the crab and throw away the \"butter\" (guts) prior to cooking.\nIt is recommended you do not eat the 'butter' (guts) of the crab.",
+   "effective": "Crab guts advisory: ODA page last updated 12/16/2026",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "odfw-231eeb008f8dcd33",
+   "scope_review": true,
+   "species": [
+    "dungeness_crab",
+    "red_rock_crab"
+   ],
+   "title": "Shellfish biotoxin closures (ODA) - Crab guts advisory: ODA page last updated 12/16/2026",
+   "units": [],
+   "url": "https://www.oregon.gov/oda/food-safety/shellfish/Pages/shellfish-closures.aspx",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nAngling for, and retention of, all Chinook salmon is closed.",
+   "effective": "Effective December 1 through December 31",
+   "effective_from": "2026-12-01",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "odfw-f82601ba5121f31f",
    "scope_review": false,
    "species": [
     "chinook"
    ],
-   "title": "Necanicum River - Effective August 1 through November 30, 2026",
+   "title": "Necanicum River - Effective December 1 through December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -69,201 +195,11 @@
   },
   {
    "activity": "fishing",
-   "detail": "In the Nehalem River up to Foss Rd (CC) Bridge (RM 15.1) and in the North Fork Nehalem River from the mouth to Hwy 53 bridge\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained in aggregate for the period.",
-   "effective": "Effective July 1 through November 30, 2026",
-   "effective_from": "2026-07-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-eb9d58cbeb9a0673",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Nehalem River (Mainstem), Bay, and North Fork - Effective July 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/nehalem-river-mainstem-and-bay",
-    "northwest/nehalem-river-mainstem-and-bay#0",
-    "northwest/nehalem-river-north-fork",
-    "northwest/nehalem-river-north-fork#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Tillamook Bay from the tips of the jetties upstream to Hwy 101 bridges on Kilchis, Miami, Wilson, and Trask Rivers, and Burton Bridge on the Tillamook River, Tillamook River above Burton Bridge, Wilson River (Mainstem) from Hwy 101 bridge to Jordan Creek, Trask River (Mainstem) from Hwy 101 bridge to confluence of North and South Forks, Kilchis River from Hwy 101 bridge to Tilden Bluff Rd Bridge (RM 11), and Miami River above Hwy 101 bridge\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than five adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective August 1 through November 30, 2026",
-   "effective_from": "2026-08-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-88dafa49e69cf651",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Tillamook Bay - Miami, Kilchis, Wilson, Trask, and Tillamook Rivers - Effective August 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/kilchis-river",
-    "northwest/kilchis-river#0",
-    "northwest/miami-river",
-    "northwest/miami-river#0",
-    "northwest/miami-river#1p",
-    "northwest/tillamook-bay",
-    "northwest/tillamook-bay#0p",
-    "northwest/tillamook-bay#1p",
-    "northwest/tillamook-river",
-    "northwest/tillamook-river#0",
-    "northwest/tillamook-river#1p",
-    "northwest/trask-river-mainstem",
-    "northwest/trask-river-mainstem#0",
-    "northwest/wilson-river-mainstem",
-    "northwest/wilson-river-mainstem#0p",
-    "northwest/wilson-river-mainstem#1p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Nestucca River and Bay up to First Bridge (near Beaver), the Little Nestucca River from Hwy 101 to USFS bridge at Dolph, and Three Rivers from the mouth to hatchery deadline and above the hatchery weir:\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than two adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective August 1 through November 30, 2026",
-   "effective_from": "2026-08-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-01ceb7d4c40106c8",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Nestucca River & Bay, Little Nestucca River, and Three Rivers - Effective August 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/little-nestucca-river",
-    "northwest/little-nestucca-river#0",
-    "northwest/nestucca-river-and-bay",
-    "northwest/nestucca-river-and-bay#0",
-    "northwest/three-rivers",
-    "northwest/three-rivers#0",
-    "northwest/three-rivers#1",
-    "northwest/three-rivers#2p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Three Rivers from the mouth to hatchery deadline:\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than two adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective October 1 through November 30, 2026",
-   "effective_from": "2026-10-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-deed1ed86ea753fd",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Nestucca River & Bay, Little Nestucca River, and Three Rivers - Effective October 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/three-rivers",
-    "northwest/three-rivers#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In Beaver Creek (Lincoln County) from the walking bridge at Ona Beach State Park upstream to the confluence of Beaver Creek and South Fork Beaver Creek\nThe daily adult wild coho salmon bag limit is one fish;\nNo more than three adult wild coho salmon may be retained for the period; and\nThe daily jack wild coho salmon bag limit is one fish in aggregate.",
-   "effective": "Effective November 1 through November 30, 2026",
-   "effective_from": "2026-11-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-97de51c9d38e2188",
-   "scope_review": false,
-   "species": [
-    "coho"
-   ],
-   "title": "Beaver Creek (Lincoln Co.) - Effective November 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/beaver-creek-lincoln-co",
-    "northwest/beaver-creek-lincoln-co#0p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Umpqua River (Mainstem) from the visible tips of the jetties to the North and South Umpqua confluence, Mainstem Smith River (Douglas Co.) from the mouth to Spencer Creek, and North Fork Smith River (Douglas Co.) from the mouth to Johnson Creek\nThe daily adult wild Chinook salmon bag limit is one fish in aggregate; and\nNo more than five adult wild Chinook salmon may be retained for the period in aggregate.",
-   "effective": "Effective July 1 through November 30, 2026",
-   "effective_from": "2026-07-01",
-   "effective_to": "2026-11-30",
-   "id": "odfw-a89f54827c33abe0",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Umpqua River (Mainstem), Smith River (Douglas Co.), North Fork Smith River (Douglas Co.) - Effective July 1 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "southwest/smith-river-mainstem-douglas-co",
-    "southwest/smith-river-mainstem-douglas-co#0",
-    "southwest/smith-river-north-fork-douglas-co",
-    "southwest/smith-river-north-fork-douglas-co#0",
-    "southwest/umpqua-river-mainstem",
-    "southwest/umpqua-river-mainstem#1"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the North Umpqua River from the mouth to the marker below Soda Springs Dam\nAngling for and retention of steelhead is closed\nAll other permanent rules for the Southwest Zone, as stated in the current annual Oregon Sport Fishing Regulations, remain in effect",
-   "effective": "Effective August 10 through November 30, 2026",
-   "effective_from": "2026-08-10",
-   "effective_to": "2026-11-30",
-   "id": "odfw-7bbe01dd75f1f4c8",
-   "scope_review": false,
-   "species": [
-    "steelhead"
-   ],
-   "title": "North Umpqua River - Effective August 10 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "southwest/north-umpqua-river",
-    "southwest/north-umpqua-river#0",
-    "southwest/north-umpqua-river#1",
-    "southwest/north-umpqua-river#2",
-    "southwest/north-umpqua-river#3",
-    "southwest/north-umpqua-river#4",
-    "southwest/north-umpqua-river#5"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "From the Hwy 730 bridge near the mouth of the Umatilla River upstream to Threemile Dam:\nAngling for and retention of fall Chinook is closed.",
-   "effective": "Effective September 22, 2026 through November 30, 2026",
-   "effective_from": "2026-09-22",
-   "effective_to": "2026-11-30",
-   "id": "odfw-8d870ba372bf5a85",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Umatilla River - Effective September 22, 2026 through November 30, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northeast/umatilla-river",
-    "northeast/umatilla-river#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
    "detail": "In the Nehalem River up to Foss Rd (CC) Bridge (RM 15.1) and in the North Fork Nehalem River from the mouth to Hwy 53 bridge\nAngling for, and retention of, all Chinook salmon is closed.",
    "effective": "Effective December 1 through December 31",
    "effective_from": "2026-12-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-64eca08d3a891059",
    "scope_review": false,
    "species": [
@@ -286,6 +222,7 @@
    "effective": "Effective December 1 through December 31, 2026",
    "effective_from": "2026-12-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-4bfcd595f07d77d7",
    "scope_review": false,
    "species": [
@@ -320,6 +257,7 @@
    "effective": "Effective December 1 through December 31, 2026",
    "effective_from": "2026-12-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-89dd4ff736b25ed0",
    "scope_review": false,
    "species": [
@@ -340,6 +278,7 @@
    "effective": "Effective August 1 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-c7c859cc09f4b8c9",
    "scope_review": false,
    "species": [
@@ -361,6 +300,7 @@
    "effective": "Effective August 1 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-feea7bd71f2617c2",
    "scope_review": false,
    "species": [
@@ -386,6 +326,7 @@
    "effective": "Effective August 1 though December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-d012e6896d294fcd",
    "scope_review": false,
    "species": [
@@ -411,6 +352,7 @@
    "effective": "Effective October 7 through December 31, 2026",
    "effective_from": "2026-10-07",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-549f4da2db6b1c37",
    "scope_review": false,
    "species": [
@@ -436,6 +378,7 @@
    "effective": "Effective August 1 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-39626cb675a38f5c",
    "scope_review": false,
    "species": [
@@ -458,6 +401,7 @@
    "effective": "Effective August 1 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-16190d6caadaeac9",
    "scope_review": false,
    "species": [
@@ -480,6 +424,7 @@
    "effective": "Effective August 1 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-b6f1104ea11b09c2",
    "scope_review": false,
    "species": [
@@ -500,6 +445,7 @@
    "effective": "Effective August 1 through December 31",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-60d6ef8e0c3eb53b",
    "scope_review": false,
    "species": [
@@ -524,6 +470,7 @@
    "effective": "Effective July 1 through December 31, 2026",
    "effective_from": "2026-07-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-c3b2322a2eb9ac38",
    "scope_review": false,
    "species": [
@@ -547,6 +494,7 @@
    "effective": "Effective July 1 through December 31, 2026",
    "effective_from": "2026-07-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-6e63caf7bb5e73dc",
    "scope_review": false,
    "species": [
@@ -567,6 +515,7 @@
    "effective": "Effective August 1 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-2534c2c3f1075d39",
    "scope_review": false,
    "species": [
@@ -587,6 +536,7 @@
    "effective": "Effective November 1 through December 31, 2026",
    "effective_from": "2026-11-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-e22c23ae456981cb",
    "scope_review": false,
    "species": [
@@ -607,6 +557,7 @@
    "effective": "Effective October 1 through December 31, 2026",
    "effective_from": "2026-10-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-d14a9283de0ed300",
    "scope_review": false,
    "species": [
@@ -627,6 +578,7 @@
    "effective": "Effective September 1 through December 31, 2026",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-819a571039bbc6f3",
    "scope_review": false,
    "species": [
@@ -644,15 +596,16 @@
   {
    "activity": "fishing",
    "detail": "In the Chetco River from the mouth to Nook Creek\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained for the period.",
-   "effective": "Effective September 1 through December 31",
+   "effective": "Effective September 1 through December 31, 2026",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
-   "id": "odfw-f840cda1eba9bb5b",
+   "gear_tokens": [],
+   "id": "odfw-bab7e1ea6d87c235",
    "scope_review": false,
    "species": [
     "chinook"
    ],
-   "title": "Chetco River - Effective September 1 through December 31",
+   "title": "Chetco River - Effective September 1 through December 31, 2026",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -663,29 +616,12 @@
   },
   {
    "activity": "fishing",
-   "detail": "In the Chetco River from RM 2.2 to Nook Creek\nAngling is restricted to fly fishing (must include strike indicator) and bobber fishing (see Bobber Fishing Rule, page 18 of 2026 Oregon Sport Fishing Regulations book).",
+   "detail": "In the Winchuck River from the Mouth to Wheeler Creek\nThe daily adult wild Chinook salmon bag limit is one fish;\nNo more than five adult wild Chinook salmon may be retained for the period.",
    "effective": "Effective September 1 through December 31, 2026",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
-   "id": "odfw-0bcb9ef434fca44a",
-   "scope_review": false,
-   "species": [],
-   "title": "Chetco River - Effective September 1 through December 31, 2026",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "southwest/chetco-river",
-    "southwest/chetco-river#0p"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "In the Winchuck River from the Mouth to Wheeler Creek\nThe daily adult wild Chinook salmon bag limit is one fish;\nNo more than five adult wild Chinook salmon may be retained for the period; and\nAngling is restricted to fly fishing (must include strike indicator) and bobber fishing (see Bobber Fishing Rule, page 18 of 2026 Oregon Sport Fishing Regulations book).",
-   "effective": "Effective September 1 through December 31, 2026",
-   "effective_from": "2026-09-01",
-   "effective_to": "2026-12-31",
-   "id": "odfw-98b94b0420b7c3f5",
+   "gear_tokens": [],
+   "id": "odfw-8fbb388b0572e50a",
    "scope_review": false,
    "species": [
     "chinook"
@@ -705,6 +641,7 @@
    "effective": "Effective August 1, 2026 through December 31, 2026",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-04916c3b4b92056a",
    "scope_review": false,
    "species": [
@@ -733,6 +670,7 @@
    "effective": "Effective August 15, 2026 through December 31, 2026",
    "effective_from": "2026-08-15",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-c1d7236c4a6595aa",
    "scope_review": false,
    "species": [
@@ -759,6 +697,7 @@
    "effective": "Effective August 15, 2026 through December 31, 2026",
    "effective_from": "2026-08-15",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-74d5c18e26bb32d5",
    "scope_review": false,
    "species": [
@@ -779,6 +718,7 @@
    "effective": "Effective August 15, 2026 through December 31, 2026",
    "effective_from": "2026-08-15",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-732f488d4b768db7",
    "scope_review": false,
    "species": [
@@ -801,6 +741,7 @@
    "effective": "Effective September 1, 2026 through December 31, 2026",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-90be471b2a2c26ff",
    "scope_review": false,
    "species": [
@@ -822,6 +763,7 @@
    "effective": "Mainstem fall season boat and individual bag rules",
    "effective_from": "2026-08-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-3c592dfbd4a9bfef",
    "scope_review": false,
    "species": [
@@ -844,10 +786,11 @@
   {
    "activity": "fishing",
    "detail": "November 1 – December 31: Retention of hatchery coho and hatchery steelhead allowed; all Chinook must be released. The daily adult bag limit is two hatchery salmon/steelhead (coho and steelhead only).",
-   "effective": "Buoy 10 upstream to Bonneville Dam: November 1 – December 31",
+   "effective": "Buoy 10 to Bonneville Dam: November 1 – December 31",
    "effective_from": "2026-11-01",
    "effective_to": "2026-12-31",
-   "id": "odfw-b1d3bec3fe03ccf8",
+   "gear_tokens": [],
+   "id": "odfw-edfb8be0b96580ad",
    "scope_review": false,
    "species": [
     "chinook",
@@ -858,7 +801,7 @@
     "sockeye",
     "steelhead"
    ],
-   "title": "Columbia River - Buoy 10 upstream to Bonneville Dam: November 1 – December 31",
+   "title": "Columbia River - Buoy 10 to Bonneville Dam: November 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -869,15 +812,16 @@
   {
    "activity": "fishing",
    "detail": "Wild coho caught downstream of the Hood River Bridge from October 16 – December 31 must be released.",
-   "effective": "Bonneville Dam upstream to The Dalles Dam: October 16 – December 31",
+   "effective": "Bonneville Dam to The Dalles Dam: October 16 – December 31",
    "effective_from": "2026-10-16",
    "effective_to": "2026-12-31",
-   "id": "odfw-a5ca4761a5a695b8",
+   "gear_tokens": [],
+   "id": "odfw-5f0f70b6cfa0d17f",
    "scope_review": false,
    "species": [
     "coho"
    ],
-   "title": "Columbia River - Bonneville Dam upstream to The Dalles Dam: October 16 – December 31",
+   "title": "Columbia River - Bonneville Dam to The Dalles Dam: October 16 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -888,10 +832,11 @@
   {
    "activity": "fishing",
    "detail": "November 1 – December 31: Retention of coho and hatchery steelhead allowed; all Chinook must be released. The daily adult bag limit is two salmon/steelhead (coho and steelhead only).",
-   "effective": "Bonneville Dam upstream to The Dalles Dam: November 1 – December 31",
+   "effective": "Bonneville Dam to The Dalles Dam: November 1 – December 31",
    "effective_from": "2026-11-01",
    "effective_to": "2026-12-31",
-   "id": "odfw-b022138ed0b10da2",
+   "gear_tokens": [],
+   "id": "odfw-e2fe79cb79a8040e",
    "scope_review": false,
    "species": [
     "chinook",
@@ -902,7 +847,7 @@
     "sockeye",
     "steelhead"
    ],
-   "title": "Columbia River - Bonneville Dam upstream to The Dalles Dam: November 1 – December 31",
+   "title": "Columbia River - Bonneville Dam to The Dalles Dam: November 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -913,15 +858,16 @@
   {
    "activity": "fishing",
    "detail": "All steelhead must be released September 1 – December 31.",
-   "effective": "The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): September 1 – December 31",
+   "effective": "The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): September 1 – December 31",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
-   "id": "odfw-27b4099f73e3beb6",
+   "gear_tokens": [],
+   "id": "odfw-f714dfd673e7abd6",
    "scope_review": false,
    "species": [
     "steelhead"
    ],
-   "title": "Columbia River - The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): September 1 – December 31",
+   "title": "Columbia River - The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): September 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -932,16 +878,17 @@
   {
    "activity": "fishing",
    "detail": "October 1 – December 31: The retention of coho is allowed; all Chinook must be released. The daily adult bag limit is two coho.",
-   "effective": "The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): October 1 – December 31",
+   "effective": "The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): October 1 – December 31",
    "effective_from": "2026-10-01",
    "effective_to": "2026-12-31",
-   "id": "odfw-954e671288f8eff2",
+   "gear_tokens": [],
+   "id": "odfw-727619c181a70e73",
    "scope_review": false,
    "species": [
     "chinook",
     "coho"
    ],
-   "title": "Columbia River - The Dalles Dam upstream to the Oregon/Washington border (upstream of McNary Dam): October 1 – December 31",
+   "title": "Columbia River - The Dalles Dam to the Oregon/Washington state line (upstream of McNary Dam): October 1 – December 31",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -951,30 +898,11 @@
   },
   {
    "activity": "fishing",
-   "detail": "In the Necanicum River from the mouth to Hwy 53 bridge at Necanicum Jct including Neawanna Cr tidewater below 12 th Ave Bridge\nEffective December 1 through December 31, angling for, and retention of, all Chinook salmon is closed.",
-   "effective": "Effective December 1 through December 31, angling for, and retention of, all Chinook salmon is closed.",
-   "effective_from": "2026-12-01",
-   "effective_to": "2026-12-31",
-   "id": "odfw-663ea714d5bd9b25",
-   "scope_review": false,
-   "species": [
-    "chinook"
-   ],
-   "title": "Necanicum River - Effective December 1 through December 31, angling for, and retention of, all Chinook salmon is closed.",
-   "units": [],
-   "url": "https://myodfw.com/articles/regulation-updates",
-   "water_ids": [
-    "northwest/necanicum-river",
-    "northwest/necanicum-river#0"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
    "detail": "Yelloweye and quillback rockfish are prohibited at all times and in all waters.",
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-263eeb85d0b45b45",
    "scope_review": true,
    "species": [
@@ -994,6 +922,9 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "gear.descending_device"
+   ],
    "id": "odfw-95218427ca7f336c",
    "scope_review": true,
    "species": [
@@ -1013,6 +944,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-d8d4365cfc3697c8",
    "scope_review": true,
    "species": [
@@ -1034,6 +966,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-c63546f92c961779",
    "scope_review": true,
    "species": [
@@ -1057,6 +990,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-07-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-8f2fa1849815b0d7",
    "scope_review": true,
    "species": [
@@ -1076,6 +1010,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-225d3d8a2b472df5",
    "scope_review": true,
    "species": [
@@ -1096,6 +1031,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-6ef09cb84dad336a",
    "scope_review": true,
    "species": [
@@ -1116,6 +1052,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-1a916b17282d15bb",
    "scope_review": true,
    "species": [
@@ -1135,6 +1072,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-1de4e2d47adbb727",
    "scope_review": true,
    "species": [
@@ -1154,6 +1092,7 @@
    "effective": "2026 season (ODFW page updated December 31, 2025)",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-1fc58a15a7c4a79d",
    "scope_review": true,
    "species": [
@@ -1171,10 +1110,34 @@
   },
   {
    "activity": "fishing",
+   "detail": "Closed.",
+   "effective": "All-Depth Season: Closed for the remainder of 2026",
+   "effective_from": "2026-10-30",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "odfw-073c1c0dd9a278f1",
+   "scope_review": true,
+   "species": [
+    "halibut"
+   ],
+   "title": "Pacific halibut — Columbia River Subarea (Cape Falcon, OR to Leadbetter Point, WA) - All-Depth Season: Closed for the remainder of 2026",
+   "units": [],
+   "url": "https://myodfw.com/pacific-halibut-sport-regulations",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "It is mandatory to have a functional descending device onboard the vessel when fishing for Pacific halibut, and to use the device when releasing any rockfish species when fishing outside (seaward) of the 30-fathom regulatory line .\nMay be taken by angling with a single line, no more than 2 hooks, and by spear.\nDaily bag limit Central Oregon Coast and Southern Oregon subareas: 2 Pacific halibut. No length limit.\nDaily bag limit Columbia River subarea: 1 Pacific halibut. No length Limit.\nPacific halibut possession limit: 1 daily bag limit at sea, 3 daily bag limits on land.\nPacific halibut annual limit: 6.\nFathom lines and conservation areas are defined by waypoints .\nThe Stonewall Bank Yelloweye Rockfish Conservation Area (about 15 miles west of Newport) is closed to Pacific halibut fishing. Anglers on vessels possessing Pacific halibut are prohibited from fishing in the Stonewall Bank YRCA, even when targeting legal species.\nPacific halibut seasons are managed and enforced based on port of landing. Halibut may only be landed into ports located within areas currently open to halibut retention, regardless of area of catch.\nWhen angling for Pacific halibut, salmon, bottomfish, tuna, and most other offshore pelagic species may be in possession or landed when Pacific halibut are onboard the vessel as regulations allow.\nIt is unlawful to fish for or take and retain any species while possessing onboard any species not allowed to be taken in that area at that time.\nDuring all-depth halibut days, either the offshore long-leader gear fishery OR the traditional general marine bottomfish fishery (lingcod and black rockfish) may be combined with halibut. The long-leader gear fishery and traditional bottomfish fishery cannot be combined on the same trip.\nSablefish and Pacific cod can be combined with all-depth halibut and the long-leader gear fishery or traditional bottomfish fishery. When retained, Pacific cod will count towards the bottomfish or long-leader gear bag limit.\nWhen combining Pacific halibut with an offshore long-leader gear trip, once the general marine species bag limit is exceeded with only long-leader approved species onboard, all anglers on the vessel must stop fishing for halibut and switch all halibut fishing gear to long-leader gear.\nAnglers are advised to consult the Oregon Sport Fishing Regulations for General (statewide), Zone, and Special Regulations prior to fishing.",
    "effective": "2026 season",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "gear.descending_device",
+    "hook.two_hooks"
+   ],
    "id": "odfw-8ba40371cbd62d08",
    "scope_review": true,
    "species": [
@@ -1194,6 +1157,11 @@
    "effective": "2026 season",
    "effective_from": "2026-01-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "hook.barbless",
+    "hook.single_point",
+    "hook.two_hooks"
+   ],
    "id": "odfw-07cf6f4fb73aed00",
    "scope_review": true,
    "species": [
@@ -1214,10 +1182,35 @@
   },
   {
    "activity": "fishing",
+   "detail": "Cape Falcon to Humbug Mountain\nWithin the Stonewall Bank Yelloweye Rockfish Conservation Area salmon angling is restricted to trolling on all depth halibut days.",
+   "effective": "2026 season note",
+   "effective_from": "2026-01-01",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "odfw-0ab6e01f2af97489",
+   "scope_review": true,
+   "species": [
+    "chinook",
+    "coho",
+    "pink",
+    "chum",
+    "sockeye"
+   ],
+   "title": "Ocean salmon — Cape Falcon to Humbug Mountain - 2026 season note",
+   "units": [],
+   "url": "https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "Humbug Mountain to OR/CA Border\nFrom August 19, retention of coho prohibited in this area.",
    "effective": "Mark-Selective Coho (fin-clipped) Season - Cape Falcon to OR/CA border: 2026-08-19 to 2026-12-31",
    "effective_from": "2026-08-19",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "odfw-6a8405908909c44b",
    "scope_review": true,
    "species": [
@@ -1230,10 +1223,132 @@
    "zones": [
     "marine"
    ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Cape Falcon to OR/CA Border\nClosed.\nChinook Season (all salmon except coho) from Cape Falcon to OR/CA border will reopen March 15, 2027 unless modified by in-season action in March 2027.",
+   "effective": "Season note: 2027-01-01 to 2027-03-14",
+   "effective_from": "2027-01-01",
+   "effective_to": "2027-03-14",
+   "gear_tokens": [],
+   "id": "odfw-106630bac96a9a88",
+   "scope_review": true,
+   "species": [
+    "chinook",
+    "pink",
+    "chum",
+    "sockeye"
+   ],
+   "title": "Ocean salmon — Cape Falcon to OR/CA border - Season note: 2027-01-01 to 2027-03-14",
+   "units": [],
+   "url": "https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf",
+   "water_ids": [],
+   "zones": [
+    "marine"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "From the Hwy 730 bridge near the mouth of the Umatilla River upstream to Threemile Dam:\nThe daily bag limit for hatchery steelhead is one fish.",
+   "effective": "Effective November 13, 2026 through April 30, 2027",
+   "effective_from": "2026-11-13",
+   "effective_to": "2027-04-30",
+   "gear_tokens": [],
+   "id": "odfw-11518b1b77565d22",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Umatilla River - Effective November 13, 2026 through April 30, 2027",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "northeast/umatilla-river",
+    "northeast/umatilla-river#0"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "In the mainstem Umpqua River\nRetention of wild Chinook salmon is prohibited.",
+   "effective": "Effective February 1 through June 30, 2027",
+   "effective_from": "2027-02-01",
+   "effective_to": "2027-06-30",
+   "gear_tokens": [],
+   "id": "odfw-681aef54457e2c55",
+   "scope_review": false,
+   "species": [
+    "chinook"
+   ],
+   "title": "Umpqua River - Effective February 1 through June 30, 2027",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "southwest/umpqua-river-mainstem"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "In areas of the North Umpqua River open to retention of wild Chinook salmon in the current annual Oregon Sport Fishing Regulations\nThe bag limit for adult wild Chinook salmon are one fish per day and 10 fish for the season (February 1 through June 30).\nAll other permanent rules for the Southwest Zone, as stated in the current annual Oregon Sport Fishing Regulations, remain in effect.",
+   "effective": "Effective February 1 through June 30, 2027",
+   "effective_from": "2027-02-01",
+   "effective_to": "2027-06-30",
+   "gear_tokens": [],
+   "id": "odfw-4549198bdb9577bb",
+   "scope_review": false,
+   "species": [
+    "chinook"
+   ],
+   "title": "Umpqua River - Effective February 1 through June 30, 2027",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "southwest/umpqua-river-mainstem"
+   ],
+   "zones": []
   }
  ],
- "published": "2026-11-08T14:43:16.000Z",
- "snapshot_day": "2026-11-08",
- "source_checked": "2026-11-08T14:43:16.000Z",
+ "editions": [
+  {
+   "chapter": "big_game",
+   "effective_from": "2027-01-01",
+   "published": "2026-11-21",
+   "season": "2027",
+   "status": "announced",
+   "title": "2027 Oregon Big Game Hunting Regulations",
+   "url": "https://www.eregulations.com/oregon/hunting"
+  },
+  {
+   "chapter": "fishing",
+   "effective_from": "2027-01-01",
+   "published": "2026-11-21",
+   "season": "2027",
+   "status": "announced",
+   "title": "2027 Oregon Sport Fishing Regulations",
+   "url": "https://www.eregulations.com/oregon/fishing"
+  },
+  {
+   "chapter": "marine",
+   "effective_from": "2027-01-01",
+   "published": "2026-11-21",
+   "season": "2027",
+   "status": "announced",
+   "title": "2027 Oregon Sport Fishing Regulations",
+   "url": "https://www.eregulations.com/oregon/fishing"
+  },
+  {
+   "chapter": "statewide",
+   "effective_from": "2027-01-01",
+   "published": "2026-11-21",
+   "season": "2027",
+   "status": "announced",
+   "title": "2027 Oregon Sport Fishing Regulations",
+   "url": "https://www.eregulations.com/oregon/fishing"
+  }
+ ],
+ "published": "2026-12-24T14:42:26.000Z",
+ "snapshot_day": "2026-12-24",
+ "source_checked": "2026-12-24T14:42:26.000Z",
  "state": "OR"
 }

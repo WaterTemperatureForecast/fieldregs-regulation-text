@@ -596,16 +596,16 @@
   {
    "activity": "fishing",
    "detail": "In the Chetco River from the mouth to Nook Creek\nThe daily adult wild Chinook salmon bag limit is one fish; and\nNo more than five adult wild Chinook salmon may be retained for the period.",
-   "effective": "Effective September 1 through December 31",
+   "effective": "Effective September 1 through December 31, 2026",
    "effective_from": "2026-09-01",
    "effective_to": "2026-12-31",
    "gear_tokens": [],
-   "id": "odfw-f840cda1eba9bb5b",
+   "id": "odfw-bab7e1ea6d87c235",
    "scope_review": false,
    "species": [
     "chinook"
    ],
-   "title": "Chetco River - Effective September 1 through December 31",
+   "title": "Chetco River - Effective September 1 through December 31, 2026",
    "units": [],
    "url": "https://myodfw.com/articles/regulation-updates",
    "water_ids": [
@@ -1267,6 +1267,46 @@
     "northeast/umatilla-river#0"
    ],
    "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "In the mainstem Umpqua River\nRetention of wild Chinook salmon is prohibited.",
+   "effective": "Effective February 1 through June 30, 2027",
+   "effective_from": "2027-02-01",
+   "effective_to": "2027-06-30",
+   "gear_tokens": [],
+   "id": "odfw-681aef54457e2c55",
+   "scope_review": false,
+   "species": [
+    "chinook"
+   ],
+   "title": "Umpqua River - Effective February 1 through June 30, 2027",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "southwest/umpqua-river-mainstem"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "In areas of the North Umpqua River open to retention of wild Chinook salmon in the current annual Oregon Sport Fishing Regulations\nThe bag limit for adult wild Chinook salmon are one fish per day and 10 fish for the season (February 1 through June 30).\nAll other permanent rules for the Southwest Zone, as stated in the current annual Oregon Sport Fishing Regulations, remain in effect.",
+   "effective": "Effective February 1 through June 30, 2027",
+   "effective_from": "2027-02-01",
+   "effective_to": "2027-06-30",
+   "gear_tokens": [],
+   "id": "odfw-4549198bdb9577bb",
+   "scope_review": false,
+   "species": [
+    "chinook"
+   ],
+   "title": "Umpqua River - Effective February 1 through June 30, 2027",
+   "units": [],
+   "url": "https://myodfw.com/articles/regulation-updates",
+   "water_ids": [
+    "southwest/umpqua-river-mainstem"
+   ],
+   "zones": []
   }
  ],
  "editions": [
@@ -1307,8 +1347,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-12-23T14:42:09.000Z",
- "snapshot_day": "2026-12-23",
- "source_checked": "2026-12-23T14:42:09.000Z",
+ "published": "2026-12-24T14:42:26.000Z",
+ "snapshot_day": "2026-12-24",
+ "source_checked": "2026-12-24T14:42:26.000Z",
  "state": "OR"
 }

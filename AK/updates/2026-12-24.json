@@ -6,6 +6,7 @@
    "effective": "SOUTHEAST ALASKA SPORT, PERSONAL USE AND SUBSISTENCE SHRIMP FISHERIES CLOSURE — Southeast",
    "effective_from": "2026-02-26",
    "effective_to": null,
+   "gear_tokens": [],
    "id": "adfg-3a16f3c77a37618b",
    "scope_review": true,
    "species": [
@@ -25,13 +26,15 @@
    "effective": "Regulations for Swan Lake Junior Trout Derby — Sitka",
    "effective_from": "2026-06-03",
    "effective_to": null,
+   "gear_tokens": [],
    "id": "adfg-a3981894803c2fae",
    "scope_review": false,
    "species": [
     "trout",
     "brook_trout",
     "cutthroat",
-    "lake_trout"
+    "lake_trout",
+    "tiger_trout"
    ],
    "title": "Regulations for Swan Lake Junior Trout Derby - Regulations for Swan Lake Junior Trout Derby — Sitka",
    "units": [],
@@ -47,6 +50,7 @@
    "effective": "Seward Lagoon Youth-Only Fishery Extended Through July 31 — North Gulf Coast \\ Res. Bay",
    "effective_from": "2026-06-25",
    "effective_to": null,
+   "gear_tokens": [],
    "id": "adfg-96c468b3b2d1fac7",
    "scope_review": true,
    "species": [
@@ -62,162 +66,11 @@
   },
   {
    "activity": "fishing",
-   "detail": "Yakutat\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Yakutat ) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Yakutat area (see attached map). In this area the following regulations apply:\nYakutat Area Alaska Residents\nSeason: May 16 – November 30 . 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Yakutat Area — Yakutat",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-903911b81bb8bb8d",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Yakutat Area - CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Yakutat Area — Yakutat",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4020",
-   "water_ids": [],
-   "zones": [
-    "yakutat"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Haines/Skagway\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Haines) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Northern Southeast Area (Haines/Skagway Area - see attached map). In this area the following regulations apply:\nNorthern Southeast Area Alaska Residents\nSeason: May 16 – November 30. 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Haines and Skagway Area — Haines/Skagway",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-3e910c81476f7392",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Haines and Skagway Area - CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Haines and Skagway Area — Haines/Skagway",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4014",
-   "water_ids": [],
-   "zones": [
-    "haines-skagway"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Juneau\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Juneau) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Northern Southeast Area (Juneau Area - see attached map). In this area the following regulations apply:\nNorthern Southeast Area Alaska Residents\nSeason: May 16 – November 30. 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Juneau/Glacier Bay Area — Juneau",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-6b81f2f7ee14373a",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Juneau/Glacier Bay Area - CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Juneau/Glacier Bay Area — Juneau",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4015",
-   "water_ids": [],
-   "zones": [
-    "juneau-glacier-bay"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Petersburg\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Petersburg) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Southern Southeast Inside Waters (SSEI - Petersburg Area - see attached map). In this area the following regulations apply:\nSouthern Southeast Inside Waters Area Alaska Residents\nSeason: May 16 – November 30. 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Petersburg Area — Petersburg",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-eb35a3fe6ebb8b2c",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Petersburg Area - CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Petersburg Area — Petersburg",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4017",
-   "water_ids": [],
-   "zones": [
-    "petersberg-wrangell"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Sitka\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Sitka) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Central Southeast Outside Waters (CSEO - Sitka Area - see attached map). In this area the following regulations apply:\nCentral Southeast Outside Area Alaska Residents\nSeason: May 16 – November 30 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Sitka Area — Sitka",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-da2924d99c0498b9",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Sitka Area - CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Sitka Area — Sitka",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4019",
-   "water_ids": [],
-   "zones": [
-    "sitka"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Prince of Wales Island\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Prince of Wales) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Southern Southeast Outer Coast Waters (SSEO – Prince of Wales Area - see attached map). In this area the following regulations apply:\nSouthern Southeast Outer Coast Area Alaska Residents\nSeason: May 16 – November 30. 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Prince of Wales Area — Prince of Wales Island",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-3d703e26d6cf6375",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Prince of Wales Area - CORRECTED - Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Prince of Wales Area — Prince of Wales Island",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4018",
-   "water_ids": [],
-   "zones": [
-    "prince-of-wales-island"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Ketchikan\n**We apologize for the second email; there was an error in the map key. Please find the fixed map included below.**\n(Ketchikan) - The Alaska Department of Fish and Game announced today that the lingcod sport fishing seasons, bag and possession limits, annual limits, and size limits have been established for the Southern Southeast Inside Waters (SSEI - Ketchikan Area - see attached map). In this area the following regulations apply:\nSouthern Southeast Inside Waters Area Alaska Residents\nSeason: May 16 – November 30. 1 per day, 2 in possession, no size limit. Nonresidents",
-   "effective": "CORRECTED- Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Ketchikan Area — Ketchikan",
-   "effective_from": "2026-04-06",
-   "effective_to": "2026-11-30",
-   "id": "adfg-d7d2e0130c767f94",
-   "scope_review": true,
-   "species": [
-    "lingcod"
-   ],
-   "title": "CORRECTED- Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Ketchikan Area - CORRECTED- Southeast Alaska 2026 Lingcod Sport Fishing Regulations for the Ketchikan Area — Ketchikan",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4016",
-   "water_ids": [],
-   "zones": [
-    "ketchikan-hyder"
-   ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "Northern Kenai\n(Soldotna) - The Alaska Department of Fish and Game (ADF&G) is implementing the following sport fishing regulation restriction for the Kenai River drainage effective 12:01 a.m. Tuesday, September 1 through 11:59 p.m. Monday, November 30, 2026:\nThe bag and possession limit for coho salmon, 16 inches or greater in length is two coho salmon. The coho salmon bag and possession limit on the Kenai River increases to three fish by regulation beginning on September 1. This action maintains the current two fish bag and possession limit for the remainder of the coho salmon fishing season.\nAnglers are reminded, fishing for Kenai River coho salmon is allowed from its mouth upstream to Bing’s Landing through November 30 (Southcentral Regulation Summary, Kenai River Lower Section page 45). Coho salmon season is allowed upstream of Bing’s Landing to the outlet of Kenai Lake through October 31 (Southcentral Regulation Summary, Kenai River Middle Section page 53). In the Russian River, fishing for coho salmon is allowed through September 30.\nDue to continued indications of below average coho salmon abundance in Cook Inlet, the Alaska Department of Fish and Game will reduce the sport fishing bag limit for coho salmon in the Kenai River to help ensure adequate escapement and long term sustainability. Escapement monitoring for Kenai Peninsula coho salmon remains limited, adding uncertainty to expectations for the 2026 return. Recent catch rates point to a weak overall return to Cook Inlet, and several major Northern Cook Inlet coho producing systems appear to be experiencing weak returns, even as smaller systems such as Jim Creek, Ship Creek, Fish Creek and Anchor River are experiencing stronger returns. Given the uncertainty surrounding coho salmon productivity and the recent pattern of weak returns, this precautionary reduction in the bag limit is warranted to ensure adequate escapement.",
-   "effective": "Kenai River Drainage Coho Salmon Limit Remains at Two Fish — Northern Kenai",
-   "effective_from": "2026-09-01",
-   "effective_to": "2026-11-30",
-   "id": "adfg-cb81e4290ace2f35",
-   "scope_review": true,
-   "species": [
-    "coho"
-   ],
-   "title": "Kenai River Drainage Coho Salmon Limit Remains at Two Fish - Kenai River Drainage Coho Salmon Limit Remains at Two Fish — Northern Kenai",
-   "units": [],
-   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4111",
-   "water_ids": [],
-   "zones": [
-    "kenai-river-drainage"
-   ]
-  },
-  {
-   "activity": "fishing",
    "detail": "Southeast\n(Sitka) - The Alaska Department of Fish and Game announced today the demersal shelf rockfish sport fishing season for nonresident anglers is being reduced from January 1- December 31 to July 1 – August 25. Seasons, bag, possession and annual limits for Southeast Alaska demersal shelf rockfish are below. Demersal shelf rockfish include yelloweye, quillback, tiger, China, canary, copper and rosethorn species.\nResident : Season: January 1 – December 31; 1 daily, 2 in possession, no annual limit; Nonresident : Season: July 1 – August 25. 1 daily, 1 in possession, annual limit of one fish. Immediately upon landing and retaining a demersal shelf rockfish, a nonresident must enter the species, date and location on the back of their sport fishing license or on a nontransferable harvest record. All anglers: When releasing any rockfish, anglers must use a deepwater release mechanism to return the fish to the depth it was hooked or to a depth of at least 100 feet. All vessels must have at least one functional deepwater release mechanism on board and readily available for use when saltwater sport fishing activities are taking place. When fishing in the exclusive economic zone (generally between 3-200 nautical miles from shore, see map below), all anglers must comply with the nonresident regulations. In January 2025, the Alaska Board of Fisheries modified sport fishing regulations to allow for limited harvest opportunity of demersal shelf rockfish, including yelloweye rockfish.\nWhile limited harvest opportunity is being provided, a conservative management approach continues to be necessary to protect the sustainability of these species. A limited fishing season has been established for nonresident anglers to protect yelloweye rockfish during their reproductive cycle, which mostly occurs during early summer. These regulations are also designed to keep the sport harvest of demersal shelf rockfish within the sport allocation for Southeast Outside Waters. A helpful flyer is available on the Fish and Game website to assist anglers with identification of rockfish.\nFor further information, contact the nearest ADF&G office or visit:",
    "effective": "Southeast Alaska 2026 Demersal Shelf Rockfish Sport Fishing Season Reduced for Nonresident Anglers — Southeast",
    "effective_from": "2026-01-26",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-1b0abf79b07e4490",
    "scope_review": true,
    "species": [
@@ -237,6 +90,7 @@
    "effective": "North Gastineau Channel Saltwaters Reopening to Sport Fishing September 19, 2026 — Juneau",
    "effective_from": "2026-09-19",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-e37ce4b86198e0be",
    "scope_review": true,
    "species": [
@@ -256,6 +110,7 @@
    "effective": "Montana Creek, Peterson Creek and Lagoon Closed to Coho Salmon Fishing — Juneau",
    "effective_from": "2026-08-27",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-8b1b007c6db2f13c",
    "scope_review": false,
    "species": [
@@ -276,6 +131,7 @@
    "effective": "SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED — Juneau",
    "effective_from": "2025-12-17",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-386c4b82ba9754fa",
    "scope_review": true,
    "species": [
@@ -295,6 +151,7 @@
    "effective": "REDOUBT BAY AND LAKE SUBSISTENCE AND SPORT SOCKEYE SALMON LIMITS INCREASED — Sitka",
    "effective_from": "2026-06-30",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-c6371d87ee305e2f",
    "scope_review": false,
    "species": [
@@ -314,6 +171,7 @@
    "effective": "CORRECTED: Sitka Area Pelagic Rockfish Limit Reduced in the Sitka Area in 2026 — Sitka",
    "effective_from": "2026-01-31",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-977313cbe0cbcb7c",
    "scope_review": true,
    "species": [
@@ -333,6 +191,7 @@
    "effective": "SECIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE — Sitka",
    "effective_from": "2025-12-15",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-1ea14c654152a93b",
    "scope_review": true,
    "species": [
@@ -348,10 +207,31 @@
   },
   {
    "activity": "fishing",
+   "detail": "Prince of Wales Island",
+   "effective": "KASAAN BAY AND SKOWL ARM PERSONAL USE AND SPORT SHRIMP POT FISHERY REMAINS CLOSED — Prince of Wales Island",
+   "effective_from": "2026-12-16",
+   "effective_to": "2026-12-31",
+   "gear_tokens": [],
+   "id": "adfg-84643004f30fab14",
+   "scope_review": true,
+   "species": [
+    "shrimp"
+   ],
+   "title": "KASAAN BAY AND SKOWL ARM PERSONAL USE AND SPORT SHRIMP POT FISHERY REMAINS CLOSED - KASAAN BAY AND SKOWL ARM PERSONAL USE AND SPORT SHRIMP POT FISHERY REMAINS CLOSED — Prince of Wales Island",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4123",
+   "water_ids": [],
+   "zones": [
+    "prince-of-wales-island"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "Prince of Wales Island\n(Craig) - The sport shrimp pot fisheries in Kasaan Bay and Skowl Arm will remain closed from 12:01 a.m., Wednesday, January 7, through Thursday, December 31, 2026. The closed waters include all waters of Kasaan Bay and Skowl Arm west of the longitude of Kasaan Point at 132°16.87′ W long.\nThe Kasaan Bay and Skowl Arm personal use and sport shrimp pot fisheries were closed in July 2025. These closures were implemented due to significant decreases in abundance observed in department pot survey catch per unit effort (CPUE) data, commercial shrimp pot fishery data, and poor personal use harvest throughout the area. The department’s most recent shrimp pot survey in the fall of 2025 indicated further decreases in abundance, with CPUE rates being the lowest recorded since the shrimp pot surveys began in 2011. Continued indicators of poor stock health, combined with weak commercial fishery performance in recent seasons, resulted in the closure of the commercial fishery for the 2025 and 2026 seasons. The personal use and sport shrimp pot fisheries closure will extend through the 2026 season.\nThe intention of this closure is to allow spot shrimp abundance in Kasaan Bay and Skowl Arm to rebuild to levels that allow sustainable harvest for all user groups. This closure will remain in effect for the 2026 season and will be reevaluated following completion of the department’s annual shrimp pot survey in the fall of 2026.\nFor further information, contact the Prince of Wales Sport Fish office at 907-826-2498 or visit our website .",
    "effective": "Kasaan Bay and Skowl Arm Sport Shrimp Pot Fisheries Remain Closed — Prince of Wales Island",
    "effective_from": "2026-01-06",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-d8c3b54f1b1c5119",
    "scope_review": true,
    "species": [
@@ -371,6 +251,9 @@
    "effective": "Little Susitna & Susitna River Drainages No Retention of Coho Salmon — Mat-Su",
    "effective_from": "2026-08-17",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "gear.artificial_only"
+   ],
    "id": "adfg-c67dfae08e51891f",
    "scope_review": true,
    "species": [
@@ -390,6 +273,9 @@
    "effective": "Susitna and Little Susitna River Drainages No Retention of Coho Salmon — Mat-Su",
    "effective_from": "2026-08-17",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "gear.artificial_only"
+   ],
    "id": "adfg-662f768b71e1abea",
    "scope_review": false,
    "species": [
@@ -411,6 +297,7 @@
    "effective": "West Cook Inlet Fresh Waters Closed to King Salmon Fishing — Mat-Su",
    "effective_from": "2026-02-09",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-44e0f34b001771e7",
    "scope_review": true,
    "species": [
@@ -430,6 +317,7 @@
    "effective": "Ship Creek Salmon Limits Increased — Anchorage",
    "effective_from": "2026-08-07",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-6cd412bdb2243bc4",
    "scope_review": false,
    "species": [
@@ -454,6 +342,7 @@
    "effective": "Kasilof River Sockeye Salmon Limits Increased — Northern Kenai",
    "effective_from": "2026-06-26",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-761761cf969a3da3",
    "scope_review": false,
    "species": [
@@ -478,6 +367,7 @@
    "effective": "Nushagak-Mulchatna Drainage Sockeye Salmon Limits Increased — Bristol Bay",
    "effective_from": "2026-06-30",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-0835afaed940085d",
    "scope_review": false,
    "species": [
@@ -502,6 +392,7 @@
    "effective": "Wood River Drainage Sockeye Salmon Limits Increased — Bristol Bay",
    "effective_from": "2026-06-30",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-9aedf4e0bb81472b",
    "scope_review": false,
    "species": [
@@ -526,6 +417,7 @@
    "effective": "Saltery Cove Drainage Sockeye Salmon Limits Restored — Kodiak",
    "effective_from": "2026-08-13",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-cef2ea91e4bc4f01",
    "scope_review": true,
    "species": [
@@ -550,6 +442,7 @@
    "effective": "Saltery Cove Drainage Sockeye Salmon Limits Reduced — Kodiak",
    "effective_from": "2026-07-30",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-a69b89ea97e65f2a",
    "scope_review": true,
    "species": [
@@ -569,6 +462,7 @@
    "effective": "Ayakulik River Drainage Sockeye Salmon Limits Increased — Kodiak",
    "effective_from": "2026-06-26",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-853c3a73b3e7e7cd",
    "scope_review": false,
    "species": [
@@ -589,6 +483,7 @@
    "effective": "Buskin River Closed to Sport Fishing for Sockeye Salmon — Kodiak",
    "effective_from": "2026-06-24",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-c53a74bc322ba451",
    "scope_review": true,
    "species": [
@@ -608,6 +503,7 @@
    "effective": "Kodiak and Afognak Islands Rockfish Limits Modified — Kodiak",
    "effective_from": "2026-06-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-f72f6d59b698de55",
    "scope_review": true,
    "species": [
@@ -627,6 +523,7 @@
    "effective": "Afognak Island Lingcod Limits Reduced — Kodiak",
    "effective_from": "2026-07-01",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-f1cc4bc638a6dfdf",
    "scope_review": false,
    "species": [
@@ -646,6 +543,10 @@
    "effective": "Kuskokwim River Drainage Coho Salmon Sport Fishery Closed — Kuskokwim",
    "effective_from": "2026-08-09",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "hook.single_point",
+    "gear.no_bait"
+   ],
    "id": "adfg-69a5c877e5ee8a23",
    "scope_review": false,
    "species": [
@@ -665,6 +566,10 @@
    "effective": "Kuskokwim River Drainage Coho Salmon Sport Fishery Closed — Kuskokwim",
    "effective_from": "2026-08-09",
    "effective_to": "2026-12-31",
+   "gear_tokens": [
+    "hook.single_point",
+    "gear.no_bait"
+   ],
    "id": "adfg-749f9502c1e9cd91",
    "scope_review": false,
    "species": [],
@@ -682,6 +587,7 @@
    "effective": "Yukon River Drainage Closed to Sport Fishing for Chum Salmon in State Waters — Yukon",
    "effective_from": "2026-07-22",
    "effective_to": "2026-12-31",
+   "gear_tokens": [],
    "id": "adfg-9eae6fe114a0dad8",
    "scope_review": false,
    "species": [
@@ -701,6 +607,7 @@
    "effective": "Southeast Alaska Regional King Salmon Sport Fishing Regulations for 2026 — Yakutat",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-cd2fac9432d6b484",
    "scope_review": true,
    "species": [
@@ -725,6 +632,7 @@
    "effective": "Sport Fishing Regulations for King Salmon in Southeast Alaska and the Haines/Skagway Area for 2026 — Haines/Skagway",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-6dfcf54af52185e0",
    "scope_review": true,
    "species": [
@@ -749,6 +657,7 @@
    "effective": "Sport Fishing Regulations for King Salmon in Southeast Alaska and the Juneau/Glacier Bay Area for 2026 — Juneau",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-29f0c666313313fe",
    "scope_review": true,
    "species": [
@@ -773,6 +682,7 @@
    "effective": "Sport Fishing Regulations for King Salmon in Southeast Alaska and the Petersburg/Wrangell Area for 2026 — Petersburg",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-748550e90ea6a0df",
    "scope_review": true,
    "species": [
@@ -797,6 +707,7 @@
    "effective": "Southeast Alaska Regional King Salmon Sport Fishing Regulations for 2026 — Sitka",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-a30e6ae686b96fca",
    "scope_review": true,
    "species": [
@@ -821,6 +732,7 @@
    "effective": "Southeast Alaska Regional King Salmon Sport Fishing Regulations for 2026 — Prince of Wales Island",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-12fb5333dbc32db6",
    "scope_review": true,
    "species": [
@@ -845,6 +757,7 @@
    "effective": "Sport Fishing Regulations for King Salmon in Southeast Alaska and the Ketchikan Area for 2026 — Ketchikan",
    "effective_from": "2026-04-01",
    "effective_to": "2027-04-30",
+   "gear_tokens": [],
    "id": "adfg-f98e7c377183d7ab",
    "scope_review": false,
    "species": [
@@ -870,6 +783,7 @@
    "effective": "Ice House Registration Requirement for the Upper Copper-Upper Susitna Management Area Suspended Through May 31, 2027 — Upper Copper Upper Susitna",
    "effective_from": "2026-09-14",
    "effective_to": "2027-05-31",
+   "gear_tokens": [],
    "id": "adfg-38e89e009df887ad",
    "scope_review": true,
    "species": [],
@@ -880,10 +794,50 @@
    "zones": [
     "upper-copper-river-and-upper-susitna-river-area"
    ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Juneau",
+   "effective": "SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED — Juneau",
+   "effective_from": "2026-12-16",
+   "effective_to": "2027-12-31",
+   "gear_tokens": [],
+   "id": "adfg-0aa33c5db9d0fad8",
+   "scope_review": true,
+   "species": [
+    "shrimp"
+   ],
+   "title": "SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED - SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED — Juneau",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4122",
+   "water_ids": [],
+   "zones": [
+    "juneau-glacier-bay"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Sitka",
+   "effective": "SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE — Sitka",
+   "effective_from": "2026-12-15",
+   "effective_to": "2027-12-31",
+   "gear_tokens": [],
+   "id": "adfg-32b8b422133e9072",
+   "scope_review": true,
+   "species": [
+    "shrimp"
+   ],
+   "title": "SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE - SECTIONS 13-B AND 13-C SUBSISTENCE AND SPORT SHRIMP FISHERIES CLOSURE — Sitka",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4121",
+   "water_ids": [],
+   "zones": [
+    "sitka"
+   ]
   }
  ],
- "published": "2026-11-08T13:40:04.000Z",
- "snapshot_day": "2026-11-08",
- "source_checked": "2026-11-08T13:40:04.000Z",
+ "published": "2026-12-24T13:40:03.000Z",
+ "snapshot_day": "2026-12-24",
+ "source_checked": "2026-12-24T13:40:03.000Z",
  "state": "AK"
 }
