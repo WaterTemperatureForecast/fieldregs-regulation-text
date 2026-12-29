@@ -797,6 +797,26 @@
   },
   {
    "activity": "fishing",
+   "detail": "Southeast\n(Sitka) - The Alaska Department of Fish and Game (ADF&G) announced today that the demersal shelf rockfish sport fishing season for nonresident anglers is being reduced from January 1-December 31 to July 1-August 25. Seasons, bag, possession and annual limits for Southeast Alaska demersal shelf rockfish are listed below. Demersal shelf rockfish species include yelloweye, quillback, tiger, China, canary, copper and rosethorn species.\nResident :\nSeason: January 1-December 31. 1 daily, 2 in possession, no annual limit. Nonresident :\nSeason: July 1-August 25. 1 daily, 1 in possession, annual limit of one fish. Immediately upon landing and retaining a demersal shelf rockfish, a nonresident must enter the species, date and location on the back of their sport fishing license or on a nontransferable harvest record. All anglers:",
+   "effective": "Southeast Alaska 2027 Demersal Shelf Rockfish Sport Fishing Season Reduced for Nonresident Anglers — Southeast",
+   "effective_from": "2026-12-28",
+   "effective_to": "2027-12-31",
+   "gear_tokens": [],
+   "id": "adfg-3263acc868b00141",
+   "scope_review": true,
+   "species": [
+    "rockfish"
+   ],
+   "title": "Southeast Alaska 2027 Demersal Shelf Rockfish Sport Fishing Season Reduced for Nonresident Anglers - Southeast Alaska 2027 Demersal Shelf Rockfish Sport Fishing Season Reduced for Nonresident Anglers — Southeast",
+   "units": [],
+   "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4124",
+   "water_ids": [],
+   "zones": [
+    "southeast-saltwater"
+   ]
+  },
+  {
+   "activity": "fishing",
    "detail": "Juneau",
    "effective": "SECTION 11-A AND TENAKEE INLET PERSONAL USE AND SPORT SHRIMP POT FISHERIES REMAIN CLOSED — Juneau",
    "effective_from": "2026-12-16",
@@ -836,8 +856,8 @@
    ]
   }
  ],
- "published": "2026-12-28T13:40:03.000Z",
- "snapshot_day": "2026-12-28",
- "source_checked": "2026-12-28T13:40:03.000Z",
+ "published": "2026-12-29T13:40:03.000Z",
+ "snapshot_day": "2026-12-29",
+ "source_checked": "2026-12-29T13:40:03.000Z",
  "state": "AK"
 }
