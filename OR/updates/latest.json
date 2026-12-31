@@ -1390,15 +1390,6 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   },
   {
-   "chapter": "marine",
-   "effective_from": "2027-01-01",
-   "published": "2026-11-21",
-   "season": "2027",
-   "status": "announced",
-   "title": "2027 Oregon Sport Fishing Regulations",
-   "url": "https://www.eregulations.com/oregon/fishing"
-  },
-  {
    "chapter": "statewide",
    "effective_from": "2027-01-01",
    "published": "2026-11-21",
@@ -1408,8 +1399,8 @@
    "url": "https://www.eregulations.com/oregon/fishing"
   }
  ],
- "published": "2026-12-29T18:41:16.000Z",
- "snapshot_day": "2026-12-29",
- "source_checked": "2026-12-29T18:41:16.000Z",
+ "published": "2026-12-30T18:40:15.000Z",
+ "snapshot_day": "2026-12-30",
+ "source_checked": "2026-12-30T18:40:15.000Z",
  "state": "OR"
 }

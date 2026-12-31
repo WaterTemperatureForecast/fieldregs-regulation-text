@@ -890,6 +890,28 @@
   },
   {
    "activity": "fishing",
+   "detail": "Opens Razor clam seasons for Mocrocks, Copalis, and Twin Harbors beaches.",
+   "effective": "Jan. 5–10, 2027.",
+   "effective_from": "2027-01-05",
+   "effective_to": "2027-01-10",
+   "gear_tokens": [],
+   "id": "wdfw-e1e0f660ef3f11ec",
+   "scope_review": false,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Copalis Beach ; which extends from the Grays Harbor north jetty to the Copalis River, and includes Ocean Shores, Oyhut, Ocean City and Copalis areas. Mocrocks Beach, which extends from the Copalis River to the southern boundary of the Quinault Reservation near the Moclips River, including Iron Springs, Roosevelt Beach, Pacific Beach and Moclips. Twin Harbors Beach, which extends from Cape Shoalwater to the south jetty at the mouth of Grays Harbor. - Jan. 5–10, 2027.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/razor-clam-digs-approved-jan-5-10-mocrocks-copalis-and-twin-harbors-beaches-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/copalis-river-grays-harbor-co",
+    "puget-sound-coastal/copalis-river-grays-harbor-co#0p",
+    "puget-sound-coastal/copalis-river-grays-harbor-co#1p"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
    "detail": "Returns fishing to permanent rules listed in the Washington Sport Fishing Rules , except adds Selective Gear Rules with only one single-point hook allowed beginning Dec. 16.\nStatewide minimum size/daily limit, except release cutthroat trout and wild rainbow trout. Selective gear rules, except only one single-point barbless hook is allowed.",
    "effective": "Dec. 16, 2026–March 31, 2027",
    "effective_from": "2026-12-16",
@@ -969,8 +991,8 @@
    "zones": []
   }
  ],
- "published": "2026-12-29T19:12:03.000Z",
- "snapshot_day": "2026-12-29",
- "source_checked": "2026-12-29T19:12:03.000Z",
+ "published": "2026-12-30T19:11:18.000Z",
+ "snapshot_day": "2026-12-30",
+ "source_checked": "2026-12-30T19:11:18.000Z",
  "state": "WA"
 }

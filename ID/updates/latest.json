@@ -74,28 +74,10 @@
     "southwest/salmon-river"
    ],
    "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "Thursday, September 10, 2026 - 2:40 PM MDT Idaho Fish and Game has issued a salvage order for two southeast Idaho water bodies: Lamont and Johnson Reservoirs in Franklin County.\nThis salvage order is effective from Sept.\n8 through Dec.",
-   "effective": "Fish salvage order issued for two southeast Idaho reservoirs",
-   "effective_from": "2026-09-08",
-   "effective_to": "2026-12-31",
-   "gear_tokens": [],
-   "id": "idfg-7dd87ff001330664",
-   "scope_review": false,
-   "species": [],
-   "title": "Fish salvage order issued for two southeast Idaho reservoirs - Fish salvage order issued for two southeast Idaho reservoirs",
-   "units": [],
-   "url": "https://idfg.idaho.gov/article/fish-salvage-order-issued-two-southeast-idaho-reservoirs",
-   "water_ids": [
-    "southeast/montpelier-reservoir"
-   ],
-   "zones": []
   }
  ],
- "published": "2026-12-30T14:42:50.000Z",
- "snapshot_day": "2026-12-30",
- "source_checked": "2026-12-30T14:42:50.000Z",
+ "published": "2026-12-31T14:43:09.000Z",
+ "snapshot_day": "2026-12-31",
+ "source_checked": "2026-12-31T14:43:09.000Z",
  "state": "ID"
 }
