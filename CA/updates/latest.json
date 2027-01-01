@@ -84,7 +84,7 @@
    "activity": "fishing",
    "detail": "California coast\nIf toxin levels are high enough, warnings and quarantines are issued to protect the recreational fishing public and shellfish consumers.\nFor information on CDFW Domoic Acid Fishery Closures, call the Domoic Acid Fishery Closure Information Line at (831) 649-2883.\nFor CDPH shellfish consumption advisories, check the News section on this web page, the CDPH website, and the CDPH Shellfish Biotoxin Information Line at 1 (800) 553-4133.\nClosures, delays and reopenings of recreational shellfish and crab fisheries are posted at https://wildlife.ca.gov/fishing/ocean/health-advisories",
    "effective": "Standing",
-   "effective_from": "2026-01-01",
+   "effective_from": "2027-01-01",
    "effective_to": null,
    "gear_tokens": [],
    "id": "cdfw-00ec9b7361b062d2",
@@ -105,47 +105,10 @@
    "zones": [
     "marine"
    ]
-  },
-  {
-   "activity": "fishing",
-   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/30/2026 1:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 31",
-   "effective_from": "2026-12-31",
-   "effective_to": "2026-12-31",
-   "gear_tokens": [],
-   "id": "cdfw-2211ca3954705833",
-   "scope_review": true,
-   "species": [],
-   "title": "Middle Fork Eel River - Dec 31",
-   "units": [],
-   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
-   "water_ids": [
-    "north-coast/eel-river-humboldt-lake-mendocino-and-trinity-cos-section-8-00-low-flo",
-    "north-coast/eel-river-humboldt-lake-mendocino-and-trinity-cos"
-   ],
-   "zones": []
-  },
-  {
-   "activity": "fishing",
-   "detail": "North Coast low-flow closures (T14 §8.00)\nLow-flow status: Closed to fishing (CDFW update 12/30/2026 1:00 PM).\nStatus is set Monday, Wednesday and Friday from stream flows; check before fishing.",
-   "effective": "Dec 31",
-   "effective_from": "2026-12-31",
-   "effective_to": "2026-12-31",
-   "gear_tokens": [],
-   "id": "cdfw-2bc4e22fd3d79ab5",
-   "scope_review": false,
-   "species": [],
-   "title": "Mattole River - Dec 31",
-   "units": [],
-   "url": "https://wildlife.ca.gov/Fishing/Inland/Low-Flow/North-Coast",
-   "water_ids": [
-    "north-coast/mattole-river-humboldt-co-also-see-ection-8-00-a-low-flow-restrictions"
-   ],
-   "zones": []
   }
  ],
- "published": "2026-12-31T14:07:56.000Z",
- "snapshot_day": "2026-12-31",
- "source_checked": "2026-12-31T14:07:56.000Z",
+ "published": "2027-01-01T14:06:50.000Z",
+ "snapshot_day": "2027-01-01",
+ "source_checked": "2027-01-01T14:06:50.000Z",
  "state": "CA"
 }

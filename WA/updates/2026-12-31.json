@@ -1,0 +1,601 @@
+{
+ "closures": [
+  {
+   "activity": "fishing",
+   "detail": "Closes sturgeon retention in Jan. and April. Species effected : White sturgeon.\nJan. 1–31: Catch-and-release fishing only. Feb. 1–March 31: Daily limit one. Minimum fork length 43 inches. Maximum fork length 54 inches. April 1–30: Catch-and-release fishing only.",
+   "effective": "Sturgeon retention delayed in John Day Pool until Feb. 1",
+   "effective_from": null,
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-5751ee9797683afd",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River, from John Day Dam to McNary Dam and all adjacent Washington tributaries. Effective dates and sturgeon - Sturgeon retention delayed in John Day Pool until Feb. 1",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-delayed-john-day-pool-until-feb-1-2026-12",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#30",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#31",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#32",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#33"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes sturgeon retention.",
+   "effective": "Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "effective_from": "2027-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-3a7d2738740d15c1",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River, from The Dalles Dam to John Day Dam and all adjacent Washington tributaries. - Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-closes-dalles-pool-2026-12",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#25",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#26",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#27",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#28",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#29"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes sturgeon retention.",
+   "effective": "Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "effective_from": "2027-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-d21ef3652ed7eda6",
+   "scope_review": false,
+   "species": [
+    "sturgeon"
+   ],
+   "title": "Columbia River, from Bonneville Dam to The Dalles Dam and all adjacent Washington tributaries. - Jan. 1, 2027, until further notice. Species effected : White sturgeon.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/sturgeon-retention-closes-bonneville-pool-2026-12",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#18",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#19",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#20",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#21",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#22",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#23",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#24"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes all fishing",
+   "effective": "Dec. 17, 2026, until further notice",
+   "effective_from": "2026-12-17",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-7431bdf22746c30a",
+   "scope_review": false,
+   "species": [],
+   "title": "From the WDFW hatchery outlet to the U.S. Highway 101 Bridge Rule: Closed to all fishing Reason for actions: This rule is necessary to minimize fishery-related impacts on wild coho returns and increase the likelihood that a sufficient number will reach the spawning grounds to meet conservation objectives. The Department will continue to monitor conditions and assess returns and may make additional changes if necessary. - Dec. 17, 2026, until further notice",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/portion-stevens-creek-closes-fishing-dec-17-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/stevens-creek-grays-harbor-co",
+    "puget-sound-coastal/stevens-creek-grays-harbor-co#2"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Opens game fish and salmon seasons in portions of the Chehalis, Humptulips, Satsop, and Skookumchuck rivers, and opens game fish season in portions of the Wynoochee River. See below for specific areas and rules.\nChehalis River from the mouth to the mouth of the Skookumchuck River, including all channels, sloughs, and interconnected waterways: All",
+   "effective": "Nov. 29, 2026, until further notice",
+   "effective_from": "2026-11-29",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-0f868dd6c65a656f",
+   "scope_review": false,
+   "species": [
+    "chinook",
+    "coho",
+    "chum",
+    "pink",
+    "salmon",
+    "sockeye"
+   ],
+   "title": "Portions of Chehalis, Humptulips, Satsop, Skookumchuck, and Wynoochee rivers to open to angling Nov. 29 - Nov. 29, 2026, until further notice",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/portions-chehalis-humptulips-satsop-skookumchuck-and-wynoochee-rivers-open-angling-nov-29-2026-11",
+   "water_ids": [
+    "puget-sound-coastal/humptulips-river-grays-harbor-co",
+    "puget-sound-coastal/skookumchuck-river-lewis-thurston-co",
+    "puget-sound-coastal/wynoochee-river-grays-harbor-co"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Returns Hoh River and South Fork Hoh River game fish seasons to permanent rules listed in the Washington Sport Fishing Rules , except prohibits the use of bait downstream of the Oxbow Campground boat launch beginning Dec. 1. Closes all salmon fishing. “All species” rules, including gear restrictions and restrictions to fishing from a floating device, are in effect as listed in the Washington Sport Fishing Rules .\nHoh River, from the Olympic National Park boundary upstream to the Department of Natural Resource’s Oxbow Campground boat launch: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules , except use of bait is prohibited. Salmon: closed. Hoh River, from the Department of Natural Resource’s Oxbow Campground boat launch upstream to Morgans Crossing boat launch: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Salmon: closed. Hoh River, from Morgans Crossing boat launch upstream to the Olympic National Park boundary below the mouth of the South Fork Hoh River: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . South Fork Hoh River, outside Olympic National Park: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules .",
+   "effective": "Dec. 1, 2026, until further notice.",
+   "effective_from": "2026-12-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-1388c70a9415b57e",
+   "scope_review": false,
+   "species": [
+    "chinook",
+    "coho",
+    "chum",
+    "pink",
+    "salmon",
+    "sockeye"
+   ],
+   "title": "Hoh and South Fork Hoh rivers to open for hatchery steelhead fishing - Dec. 1, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/hoh-and-south-fork-hoh-rivers-open-hatchery-steelhead-fishing-2026-11",
+   "water_ids": [
+    "puget-sound-coastal/hoh-river-south-fork-jefferson-co"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes steelhead fishing.",
+   "effective": "Nov. 30, 2026, until further notice.",
+   "effective_from": "2026-11-30",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-b049463eb1e70ab5",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Columbia River from the I-182 Bridge (Richland) upstream to the Old Hanford townsite powerline crossing. - Nov. 30, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/hanford-reach-steelhead-fishery-close-nov-30-2026-11",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#39",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#40",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#41",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#42",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#43",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#44"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Returns to permanent rules listed in the Washington Sport Fishing Rules pamphlet .",
+   "effective": "Nov. 6, 2026, until further notice.",
+   "effective_from": "2026-11-06",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-a60406ff3cdcc4d9",
+   "scope_review": false,
+   "species": [],
+   "title": "Green (Duwamish) River, from Auburn Black Diamond Road Bridge upstream to the Tacoma Municipal Boundary Marker. - Nov. 6, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/upper-green-duwamish-river-fishing-closure-rescinded-2026-11",
+   "water_ids": [
+    "puget-sound-coastal/green-duwamish-river-king-co",
+    "puget-sound-coastal/green-duwamish-river-king-co#4",
+    "puget-sound-coastal/green-duwamish-river-king-co#5",
+    "puget-sound-coastal/green-duwamish-river-king-co#6"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes all fishing.\nClosed to all fishing.",
+   "effective": "Oct. 24, 2026, until further notice.",
+   "effective_from": "2026-10-24",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-1d5c5fcdad5a375a",
+   "scope_review": false,
+   "species": [],
+   "title": "Copalis River, Joe Creek, and Moclips River closing to all fishing - Oct. 24, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/copalis-river-joe-creek-and-moclips-river-closing-all-fishing-2026-10",
+   "water_ids": [
+    "puget-sound-coastal/copalis-river-grays-harbor-co",
+    "puget-sound-coastal/joe-creek-grays-harbor-co",
+    "puget-sound-coastal/moclips-river-grays-harbor-co"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes all fishing.",
+   "effective": "Oct. 24, 2026, until further notice.",
+   "effective_from": "2026-10-24",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-2b8a2004bb6cd846",
+   "scope_review": true,
+   "species": [],
+   "title": "Marine Area 2-1 (Willapa Bay). (a subarea of Marine Area 2) - Oct. 24, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10",
+   "water_ids": [],
+   "zones": [
+    "marine-area-2"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes all fishing.",
+   "effective": "Oct. 24, 2026, until further notice.",
+   "effective_from": "2026-10-24",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-ce35de13593c8362",
+   "scope_review": true,
+   "species": [],
+   "title": "Marine Area 2-2 (Grays Harbor) including Humptulips North Bay and East Grays Harbor but excluding the Ocean Shores and Westport boat basins. (a subarea of Marine Area 2) - Oct. 24, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10",
+   "water_ids": [],
+   "zones": [
+    "marine-area-2"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Reduces hatchery steelhead daily limit.\nOpen daily. Daily limit 1 hatchery steelhead. Barbless hooks required.",
+   "effective": "Sept. 18, 2026, until further notice.",
+   "effective_from": "2026-09-18",
+   "effective_to": null,
+   "gear_tokens": [
+    "hook.barbless"
+   ],
+   "id": "wdfw-97f386f196ccab30",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Tucannon River from the mouth to the Tucannon Hatchery Road bridge. - Sept. 18, 2026, until further notice.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/tucannon-river-hatchery-steelhead-fishing-update-2026-09",
+   "water_ids": [
+    "columbia-basin/tucannon-river-columbia-garfield-co",
+    "columbia-basin/tucannon-river-columbia-garfield-co#0"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Reduces hatchery steelhead daily limits.\nFrom the mouth of the Snake River (Burbank to Pasco railroad bridge at Snake River mile 1.25) to the Lower Granite dam (Catch Record Card (CRC) areas 640, 642, 644 and 646): Open daily. Daily limit one hatchery steelhead. Barbless hooks required. From Lower Granite Dam upstream to the Oregon state line (CRC areas 648 and 650): Open daily. Daily limit two hatchery steelhead. Barbless hooks required.",
+   "effective": "Sept. 18, 2026, until further notice. Location and",
+   "effective_from": "2026-09-18",
+   "effective_to": null,
+   "gear_tokens": [
+    "hook.barbless"
+   ],
+   "id": "wdfw-5e67270536d0c56e",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Snake River hatchery steelhead fishing update - Sept. 18, 2026, until further notice. Location and",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/snake-river-hatchery-steelhead-fishing-update-2026-09",
+   "water_ids": [
+    "columbia-basin/snake-river-columbia-garfield-franklin-walla-walla-whitman-co"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "See Bottomfish Closure : west of the easternmost point of Dungeness Spit (48°11.45'N, 123°06.02'W) fishing for bottomfish prohibited seaward as defined by the coordinates of the Bottomfish Closure, and fishing for bottomfish prohibited in waters deeper than 120’ east of the easternmost point of Dungeness Spit (48°11.45'N, 123°06.02'W).",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-b7d12734509aacbf",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 6 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-6",
+   "water_ids": [],
+   "zones": [
+    "marine-area-6"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing for bottomfish prohibited in waters deeper than 120’.",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-47e948aed12d3601",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 7 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-7",
+   "water_ids": [],
+   "zones": [
+    "marine-area-7"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing for bottomfish prohibited in waters deeper than 120’.",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-5e2dc4c4bb0fff47",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 8 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-8",
+   "water_ids": [],
+   "zones": [
+    "marine-area-8"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing for bottomfish prohibited in waters deeper than 120’.",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-7276fa54e4b58eaf",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 9 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-9",
+   "water_ids": [],
+   "zones": [
+    "marine-area-9"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing for bottomfish prohibited in waters deeper than 120’.",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-7f4f4522f227edea",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 10 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-10",
+   "water_ids": [],
+   "zones": [
+    "marine-area-10"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing for bottomfish prohibited in waters deeper than 120’.",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-f6155ffdced3d3b0",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 11 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-11",
+   "water_ids": [],
+   "zones": [
+    "marine-area-11"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Fishing for bottomfish prohibited in waters deeper than 120’.",
+   "effective": "Every day of the 2026 regulations",
+   "effective_from": "2026-01-01",
+   "effective_to": null,
+   "gear_tokens": [],
+   "id": "wdfw-3afcd1ac0ef9e67e",
+   "scope_review": false,
+   "species": [
+    "rockfish",
+    "lingcod",
+    "sablefish",
+    "flatfish",
+    "cabezon",
+    "greenling",
+    "pacific_cod",
+    "shark",
+    "groundfish"
+   ],
+   "title": "Bottomfish - Marine Area 13 - Every day of the 2026 regulations",
+   "units": [],
+   "url": "https://www.eregulations.com/washington/fishing/marine-area-13",
+   "water_ids": [],
+   "zones": [
+    "marine-area-13"
+   ]
+  },
+  {
+   "activity": "fishing",
+   "detail": "Opens Razor clam seasons for Mocrocks, Copalis, and Twin Harbors beaches.",
+   "effective": "Jan. 5–10, 2027.",
+   "effective_from": "2027-01-05",
+   "effective_to": "2027-01-10",
+   "gear_tokens": [],
+   "id": "wdfw-e1e0f660ef3f11ec",
+   "scope_review": false,
+   "species": [
+    "razor_clam"
+   ],
+   "title": "Copalis Beach ; which extends from the Grays Harbor north jetty to the Copalis River, and includes Ocean Shores, Oyhut, Ocean City and Copalis areas. Mocrocks Beach, which extends from the Copalis River to the southern boundary of the Quinault Reservation near the Moclips River, including Iron Springs, Roosevelt Beach, Pacific Beach and Moclips. Twin Harbors Beach, which extends from Cape Shoalwater to the south jetty at the mouth of Grays Harbor. - Jan. 5–10, 2027.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/razor-clam-digs-approved-jan-5-10-mocrocks-copalis-and-twin-harbors-beaches-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/copalis-river-grays-harbor-co",
+    "puget-sound-coastal/copalis-river-grays-harbor-co#0p",
+    "puget-sound-coastal/copalis-river-grays-harbor-co#1p"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Returns fishing to permanent rules listed in the Washington Sport Fishing Rules , except adds Selective Gear Rules with only one single-point hook allowed beginning Dec. 16.\nStatewide minimum size/daily limit, except release cutthroat trout and wild rainbow trout. Selective gear rules, except only one single-point barbless hook is allowed.",
+   "effective": "Dec. 16, 2026–March 31, 2027",
+   "effective_from": "2026-12-16",
+   "effective_to": "2027-03-31",
+   "gear_tokens": [
+    "gear.artificial_only",
+    "hook.single_point",
+    "hook.barbless"
+   ],
+   "id": "wdfw-a331c74465cedeaf",
+   "scope_review": false,
+   "species": [],
+   "title": "Clearwater River (Jefferson County) from the mouth to Snahapish River. Game fish - Dec. 16, 2026–March 31, 2027",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/clearwater-river-reopen-game-fish-2026-12",
+   "water_ids": [
+    "puget-sound-coastal/clearwater-river-jefferson-co",
+    "puget-sound-coastal/clearwater-river-jefferson-co#0"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Returns game fish seasons to permanent rules listed in the Washington Sport Fishing Rules in the Naselle and Willapa rivers. Opens salmon seasons in the Naselle and Willapa rivers with a reduced adult daily limit. “All species” rules, including gear restrictions, night closures, and areas listed as closed waters, are in effect as listed in the Washington Sport Fishing Rules .\nNaselle River from the U.S. Highway 101 Bridge to the Crown Mainline (Salme) Bridge: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Salmon: Open through Jan. 31. Minimum size 12 inches. Daily limit six including no more than one adult. Release wild Chinook and wild coho. Naselle River from the Crown Mainline (Salme) Bridge to the North Fork: Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Willapa River from mouth (City of South Bend boat launch) to the Highway 6 Bridge (near the town of Lebam): Game fish: Open under permanent rules listed in the Washington Sport Fishing Rules . Salmon: Open through Jan. 31. Minimum size 12 inches. Daily limit six including no more than one adult. Release wild Chinook and wild coho.",
+   "effective": "Nov. 23, 2026–March 31, 2027",
+   "effective_from": "2026-11-23",
+   "effective_to": "2027-03-31",
+   "gear_tokens": [],
+   "id": "wdfw-43e68f7df0ba187b",
+   "scope_review": false,
+   "species": [
+    "chinook",
+    "coho",
+    "chum",
+    "pink",
+    "salmon",
+    "sockeye"
+   ],
+   "title": "Fishing seasons to reopen on Naselle and Willapa rivers - Nov. 23, 2026–March 31, 2027",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/fishing-seasons-reopen-naselle-and-willapa-rivers-2026-11",
+   "water_ids": [
+    "puget-sound-coastal/naselle-river-pacific-co",
+    "puget-sound-coastal/naselle-river-pacific-wahkiakum-co",
+    "puget-sound-coastal/willapa-river-pacific-co"
+   ],
+   "zones": []
+  },
+  {
+   "activity": "fishing",
+   "detail": "Closes angling for and retention of steelhead.",
+   "effective": "Jan. 1– March 31, 2027.",
+   "effective_from": "2027-01-01",
+   "effective_to": "2027-03-31",
+   "gear_tokens": [],
+   "id": "wdfw-81445e6169cb48dd",
+   "scope_review": false,
+   "species": [
+    "steelhead"
+   ],
+   "title": "Columbia River from The Dalles Dam to Highway 730 at the Washington/Oregon border . - Jan. 1– March 31, 2027.",
+   "units": [],
+   "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules/lower-columbia-river-steelhead-fishery-update-2026-11",
+   "water_ids": [
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#25",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#26",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#27",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#28",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#29",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#30",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#31",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#32",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#33",
+    "columbia-basin/columbia-river-where-the-river-coincides-with-the-boundary-between-was#34"
+   ],
+   "zones": []
+  }
+ ],
+ "published": "2026-12-31T19:05:50.000Z",
+ "snapshot_day": "2026-12-31",
+ "source_checked": "2026-12-31T19:05:50.000Z",
+ "state": "WA"
+}
